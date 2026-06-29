@@ -1,0 +1,5910 @@
+canonical_identifier: bkk:krp/KR3eq042/jc/v1
+canonical_location: https://kanripo.org/bkk/KR3eq042/jc/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 醫學原理
+  identifiers:
+    krp: KR3eq042
+  tags:
+    kr-categories: KR3eq
+    tls-dates: dat04250
+  source:
+    repository: tls-texts
+    path: data/tls/KR3eq042.xml
+  edition:
+    short: jc
+assets:
+  parts:
+  - {seq: 0, filename: KR3eq042_000-jc.yaml, hash: 'sha256:a0d40161230af141d59f7b738c5951ef86629021b0edf2e7363df29e39d028e8'}
+  - {seq: 1, filename: KR3eq042_001-jc.yaml, hash: 'sha256:edd43cf8d3b6c58aa631c2168cf93b565fc65867cd90cc6b82425c5277123948'}
+  - {seq: 2, filename: KR3eq042_002-jc.yaml, hash: 'sha256:855be5529f42ce55d2e5df16edc69b3d0e2288daa7cb8b2b9f7c971ee755d0fd'}
+  - {seq: 3, filename: KR3eq042_003-jc.yaml, hash: 'sha256:fd90c7e9d553c283efa27b906510788a6b16a1ee5f1427bf7242c248e1e8deaa'}
+  - {seq: 4, filename: KR3eq042_004-jc.yaml, hash: 'sha256:6fcccbeb5aaff6be13b6acd9a03b347607194df5a25dee521b918c67802303f7'}
+  - {seq: 5, filename: KR3eq042_005-jc.yaml, hash: 'sha256:ce16009051bbcff94bab0f87e24977b78471ae5a4de9c6df6bd3ad0b153c64f6'}
+  - {seq: 6, filename: KR3eq042_006-jc.yaml, hash: 'sha256:7631bd5b2d0020e76de071a35550058a2e38d9e98662e8e4e21539d927e7faba'}
+  - {seq: 7, filename: KR3eq042_007-jc.yaml, hash: 'sha256:30bb741f5ab5f2ee847df4aca77f5ebcfcb9f70cecb12b047eca0e40c1309c04'}
+  - {seq: 8, filename: KR3eq042_008-jc.yaml, hash: 'sha256:4da4d008b1e5cf64a83ad4e08312d3417bae2daf2116a6becbeb6e423a31b167'}
+  - {seq: 9, filename: KR3eq042_009-jc.yaml, hash: 'sha256:bd6f67a0c17d8949af10a35dfc6b2a462a6379c9c7cd15ddf4f39a81f0cfb1f8'}
+  - {seq: 10, filename: KR3eq042_010-jc.yaml, hash: 'sha256:13c1455418df3aefbc232b42b3e4fc3750ae01b04f75383fcf82c32640509e46'}
+  - {seq: 11, filename: KR3eq042_011-jc.yaml, hash: 'sha256:6202b88981c7483a4ec5aa6bfcb51d979cb48f3599c2b0d2ddc150ad6532e7df'}
+  - {seq: 12, filename: KR3eq042_012-jc.yaml, hash: 'sha256:f6a1c06b4a8fd6ff00db238fece45fb18e79ee8a7543d0d69773890eb54bbee6'}
+  - {seq: 13, filename: KR3eq042_013-jc.yaml, hash: 'sha256:6e3383b8e676c7d6b4a7de47be51906e45ee5b98b93dbace4e8cde703da78914'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR3eq042_000-jc.markers.yaml, hash: 'sha256:5cebd1e7bd91332bebe1b9d7c47ebd7add610f3bebf2a4bae4182f685a875a54'}
+  - {seq: 1, role: markers, filename: assets/KR3eq042_001-jc.markers.yaml, hash: 'sha256:fcae1abc44bdb0d261aafbab825de2c846b9aa7e0f90516e0a415fbcfbeca601'}
+  - {seq: 2, role: markers, filename: assets/KR3eq042_002-jc.markers.yaml, hash: 'sha256:0a0f570079b92fea63000f43e63d69ce48f51184a55b0973e79ffe109b81bd5f'}
+  - {seq: 3, role: markers, filename: assets/KR3eq042_003-jc.markers.yaml, hash: 'sha256:ed03e38e4f68e592f60e71333d15eaeb9a2191048fd182b9cad01647bcf9f2ec'}
+  - {seq: 4, role: markers, filename: assets/KR3eq042_004-jc.markers.yaml, hash: 'sha256:bac3d624988ab84a24588a7f558451cfa5cf908db7adffd403541516e9813fa1'}
+  - {seq: 5, role: markers, filename: assets/KR3eq042_005-jc.markers.yaml, hash: 'sha256:30183e7c859667229abcce77fbc0bc7d59bd3024d16f6a7a18678149f85aa58a'}
+  - {seq: 6, role: markers, filename: assets/KR3eq042_006-jc.markers.yaml, hash: 'sha256:74841c6843f5e1cde73c030038c7b33341f6245f3421071cfa44827db4f5e3db'}
+  - {seq: 7, role: markers, filename: assets/KR3eq042_007-jc.markers.yaml, hash: 'sha256:d806310f12b0b70eb7740c472843f9958ec2a5b59f10aed028c4d105540805e3'}
+  - {seq: 8, role: markers, filename: assets/KR3eq042_008-jc.markers.yaml, hash: 'sha256:3059356fc5c8f0aa7917154c2f3fd068f21fc08987ad5ff213a6d170e0e5714e'}
+  - {seq: 9, role: markers, filename: assets/KR3eq042_009-jc.markers.yaml, hash: 'sha256:0778af50252070914e7ea959814e38212a9a279937d95d53d0e6ea870957c08c'}
+  - {seq: 10, role: markers, filename: assets/KR3eq042_010-jc.markers.yaml, hash: 'sha256:b639a37c308c5848b170cc999c3ab7f49ed1112e5f00026950edb2f0e08f0b28'}
+  - {seq: 11, role: markers, filename: assets/KR3eq042_011-jc.markers.yaml, hash: 'sha256:079366732692af713cea65dc815ebc364eca980c77da04dce0fc094a4e9632f1'}
+  - {seq: 12, role: markers, filename: assets/KR3eq042_012-jc.markers.yaml, hash: 'sha256:0de1a35ffe5ab65ccfa2a9d36b10971cca3d6cfeba2cdaa95077d3564e7b6365'}
+  - {seq: 13, role: markers, filename: assets/KR3eq042_013-jc.markers.yaml, hash: 'sha256:c26cedfd0103f7da32f77bffd0a4de456a82157346c403a2b00dc9a2a895e186'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR3eq042_jc_000-d2.h1s1
+    span:
+    - front
+    - 0
+    - 325
+  label: 序
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR3eq042_jc_001-d3.h1s1
+    span:
+    - body
+    - 0
+    - 9595
+  label: 卷之一
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR3eq042_jc_001-d3d14
+    span:
+    - body
+    - 113
+    - 717
+  label: 手太陰肺經圖論
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3eq042_jc_001-d3.d14d6
+    span:
+    - body
+    - 520
+    - 671
+  label: 其穴一十有一
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR3eq042_jc_001-d3.d14d7
+    span:
+    - body
+    - 671
+    - 717
+  label: 穴法歌括
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR3eq042_jc_001-d3d15
+    span:
+    - body
+    - 717
+    - 1397
+  label: 手陽明大腸經圖論
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3eq042_jc_001-d3.d15d6
+    span:
+    - body
+    - 1063
+    - 1337
+  label: 其穴有二十
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR3eq042_jc_001-d3.d15d7
+    span:
+    - body
+    - 1337
+    - 1397
+  label: 穴法歌括
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR3eq042_jc_001-d3d16
+    span:
+    - body
+    - 1397
+    - 2184
+  label: 足陽明胃經圖論
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3eq042_jc_001-d3.d16d4
+    span:
+    - body
+    - 1404
+    - 2068
+  label: 其穴四十有五
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR3eq042_jc_001-d3.d16d5
+    span:
+    - body
+    - 2068
+    - 2184
+  label: 穴法歌括
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR3eq042_jc_001-d3d17
+    span:
+    - body
+    - 2184
+    - 3147
+  label: 足太陰脾經圖論
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3eq042_jc_001-d3.d17d6
+    span:
+    - body
+    - 2676
+    - 3087
+  label: 其穴二十有一
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR3eq042_jc_001-d3.d17d7
+    span:
+    - body
+    - 3087
+    - 3147
+  label: 穴法歌括
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR3eq042_jc_001-d3d18
+    span:
+    - body
+    - 3147
+    - 3706
+  label: 手少陰心經圖論
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3eq042_jc_001-d3.d18d6
+    span:
+    - body
+    - 3559
+    - 3674
+  label: 其穴有九
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR3eq042_jc_001-d3.d18d7
+    span:
+    - body
+    - 3674
+    - 3706
+  label: 穴法歌括
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR3eq042_jc_001-d3d19
+    span:
+    - body
+    - 3706
+    - 4398
+  label: 手太陽小腸經圖論
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3eq042_jc_001-d3.d19d6
+    span:
+    - body
+    - 4065
+    - 4338
+  label: 其穴一十有九
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR3eq042_jc_001-d3.d19d7
+    span:
+    - body
+    - 4338
+    - 4398
+  label: 穴法歌括
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR3eq042_jc_001-d3d20
+    span:
+    - body
+    - 4398
+    - 5219
+  label: 足太陽膀胱經圖論
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3eq042_jc_001-d3.d20d6
+    span:
+    - body
+    - 5040
+    - 5046
+  label: 其穴六十有三
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR3eq042_jc_001-d3.d20d7
+    span:
+    - body
+    - 5046
+    - 5219
+  label: 穴法歌括
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR3eq042_jc_001-d3d21
+    span:
+    - body
+    - 5219
+    - 6141
+  label: 足少陰腎經圖論
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3eq042_jc_001-d3.d21d6
+    span:
+    - body
+    - 5671
+    - 6067
+  label: 其穴二十有七
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR3eq042_jc_001-d3.d21d7
+    span:
+    - body
+    - 6067
+    - 6141
+  label: 穴法歌括
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR3eq042_jc_001-d3d22
+    span:
+    - body
+    - 6141
+    - 6544
+  label: 手厥陰心包絡經圖論
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3eq042_jc_001-d3.d22d6
+    span:
+    - body
+    - 6397
+    - 6512
+  label: 其穴有九
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR3eq042_jc_001-d3.d22d7
+    span:
+    - body
+    - 6512
+    - 6544
+  label: 穴法歌括
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR3eq042_jc_001-d3d23
+    span:
+    - body
+    - 6544
+    - 7277
+  label: 手少陽三焦經圖論
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3eq042_jc_001-d3.d23d6
+    span:
+    - body
+    - 6910
+    - 7203
+  label: 其穴二十有三
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR3eq042_jc_001-d3.d23d7
+    span:
+    - body
+    - 7203
+    - 7277
+  label: 穴法歌括
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR3eq042_jc_001-d3d24
+    span:
+    - body
+    - 7277
+    - 8778
+  label: 足少陽膽經圖論
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3eq042_jc_001-d3.d24d6
+    span:
+    - body
+    - 8055
+    - 8662
+  label: 其穴四十有三
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR3eq042_jc_001-d3.d24d7
+    span:
+    - body
+    - 8662
+    - 8778
+  label: 穴法歌括
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR3eq042_jc_001-d3d25
+    span:
+    - body
+    - 8778
+    - 9595
+  label: 足厥陰肝經圖論
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3eq042_jc_001-d3.d25d6
+    span:
+    - body
+    - 9316
+    - 9549
+  label: 其穴一十有三
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR3eq042_jc_001-d3.d25d7
+    span:
+    - body
+    - 9549
+    - 9595
+  label: 穴法歌括
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR3eq042_jc_002-d4.h1s1
+    span:
+    - body
+    - 0
+    - 1957
+  label: 卷之二
+  type: section
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR3eq042_jc_002-d4d2
+    span:
+    - body
+    - 3
+    - 584
+  label: 任脈圖論
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3eq042_jc_002-d4.d2d6
+    span:
+    - body
+    - 259
+    - 510
+  label: 其穴二十有四
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR3eq042_jc_002-d4.d2d7
+    span:
+    - body
+    - 510
+    - 584
+  label: 穴法歌括
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR3eq042_jc_002-d4d3
+    span:
+    - body
+    - 584
+    - 1222
+  label: 督脈圖論
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3eq042_jc_002-d4.d3d6
+    span:
+    - body
+    - 862
+    - 1148
+  label: 其穴二十有七
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR3eq042_jc_002-d4.d3d7
+    span:
+    - body
+    - 1148
+    - 1222
+  label: 穴法歌括
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR3eq042_jc_002-d4d4
+    span:
+    - body
+    - 1222
+    - 1320
+  label: 衝脈論
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3eq042_jc_002-d4d5
+    span:
+    - body
+    - 1320
+    - 1387
+  label: 帶脈論
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3eq042_jc_002-d4d6
+    span:
+    - body
+    - 1387
+    - 1505
+  label: 陽蹻脈論
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3eq042_jc_002-d4d7
+    span:
+    - body
+    - 1505
+    - 1620
+  label: 陰蹻脈論
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3eq042_jc_002-d4d8
+    span:
+    - body
+    - 1620
+    - 1744
+  label: 陽維脈論
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3eq042_jc_002-d4d9
+    span:
+    - body
+    - 1744
+    - 1833
+  label: 陰維脈論
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3eq042_jc_002-d4d10
+    span:
+    - body
+    - 1833
+    - 1957
+  label: 奇經八脈總論
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3eq042_jc_003-d5.h1s1
+    span:
+    - body
+    - 0
+    - 28444
+  label: 卷之三
+  type: section
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR3eq042_jc_003-d5d2
+    span:
+    - body
+    - 3
+    - 4220
+  label: 中風門
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3eq042_jc_003-d5.d2d2
+    span:
+    - body
+    - 6
+    - 622
+  label: 論
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3eq042_jc_003-d5.d2d3
+    span:
+    - body
+    - 622
+    - 730
+  label: 中風脈法
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3eq042_jc_003-d5.d2d4
+    span:
+    - body
+    - 730
+    - 881
+  label: 治中風大法
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3eq042_jc_003-d5.d2d5
+    span:
+    - body
+    - 881
+    - 1570
+  label: 丹溪治中風活套
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3eq042_jc_003-d5.d2d6
+    span:
+    - body
+    - 1570
+    - 3788
+  label: 治中風方
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3eq042_jc_003-d5.d2d7
+    span:
+    - body
+    - 3788
+    - 4194
+  label: 治氣中
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3eq042_jc_003-d5.d2d8
+    span:
+    - body
+    - 4194
+    - 4220
+  label: 附方
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3eq042_jc_003-d5d3
+    span:
+    - body
+    - 4220
+    - 17091
+  label: 傷寒門
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3eq042_jc_003-d5.d3d2
+    span:
+    - body
+    - 4223
+    - 4758
+  label: 論
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3eq042_jc_003-d5.d3d3
+    span:
+    - body
+    - 4758
+    - 5081
+  label: 傷寒脈法
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3eq042_jc_003-d5.d3d4
+    span:
+    - body
+    - 5081
+    - 5184
+  label: 治傷寒大法
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3eq042_jc_003-d5.d3d5
+    span:
+    - body
+    - 5184
+    - 6063
+  label: 丹溪治傷寒活套
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3eq042_jc_003-d5.d3d6
+    span:
+    - body
+    - 6063
+    - 17037
+  label: 治傷寒方
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3eq042_jc_003-d5.d3d7
+    span:
+    - body
+    - 17037
+    - 17091
+  label: 附方
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3eq042_jc_003-d5d4
+    span:
+    - body
+    - 17091
+    - 18796
+  label: 暑門
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3eq042_jc_003-d5.d4d2
+    span:
+    - body
+    - 17093
+    - 17496
+  label: 論
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3eq042_jc_003-d5.d4d3
+    span:
+    - body
+    - 17496
+    - 17542
+  label: 暑脈法
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3eq042_jc_003-d5.d4d4
+    span:
+    - body
+    - 17542
+    - 17568
+  label: 治暑大法
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3eq042_jc_003-d5.d4d5
+    span:
+    - body
+    - 17568
+    - 17709
+  label: 丹溪治暑活套
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3eq042_jc_003-d5.d4d6
+    span:
+    - body
+    - 17709
+    - 18777
+  label: 治暑方
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3eq042_jc_003-d5.d4d7
+    span:
+    - body
+    - 18777
+    - 18796
+  label: 附方
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3eq042_jc_003-d5d5
+    span:
+    - body
+    - 18796
+    - 20975
+  label: 濕門
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3eq042_jc_003-d5.d5d2
+    span:
+    - body
+    - 18798
+    - 19150
+  label: 論
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3eq042_jc_003-d5.d5d3
+    span:
+    - body
+    - 19150
+    - 19202
+  label: 濕脈法
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3eq042_jc_003-d5.d5d4
+    span:
+    - body
+    - 19202
+    - 19306
+  label: 治濕大法
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3eq042_jc_003-d5.d5d5
+    span:
+    - body
+    - 19306
+    - 19936
+  label: 丹溪治濕活套
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3eq042_jc_003-d5.d5d6
+    span:
+    - body
+    - 19936
+    - 20920
+  label: 治濕藥方
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3eq042_jc_003-d5.d5d7
+    span:
+    - body
+    - 20920
+    - 20975
+  label: 附方
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3eq042_jc_003-d5d6
+    span:
+    - body
+    - 20975
+    - 23137
+  label: 燥門
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3eq042_jc_003-d5.d6d2
+    span:
+    - body
+    - 20977
+    - 21191
+  label: 論
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3eq042_jc_003-d5.d6d3
+    span:
+    - body
+    - 21191
+    - 21208
+  label: 燥症脈法
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3eq042_jc_003-d5.d6d4
+    span:
+    - body
+    - 21208
+    - 21357
+  label: 丹溪治燥活套
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3eq042_jc_003-d5.d6d5
+    span:
+    - body
+    - 21357
+    - 23123
+  label: 治燥藥方
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3eq042_jc_003-d5.d6d6
+    span:
+    - body
+    - 23123
+    - 23137
+  label: 附方
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3eq042_jc_003-d5d7
+    span:
+    - body
+    - 23137
+    - 25478
+  label: 熱門
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3eq042_jc_003-d5.d7d2
+    span:
+    - body
+    - 23139
+    - 23400
+  label: 論
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3eq042_jc_003-d5.d7d3
+    span:
+    - body
+    - 23400
+    - 23485
+  label: 熱脈法
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3eq042_jc_003-d5.d7d4
+    span:
+    - body
+    - 23485
+    - 23530
+  label: 治熱大法
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3eq042_jc_003-d5.d7d5
+    span:
+    - body
+    - 23530
+    - 23733
+  label: 丹溪治熱活套
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3eq042_jc_003-d5.d7d6
+    span:
+    - body
+    - 23733
+    - 25388
+  label: 治熱方
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3eq042_jc_003-d5.d7d7
+    span:
+    - body
+    - 25388
+    - 25478
+  label: 附方
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3eq042_jc_003-d5d8
+    span:
+    - body
+    - 25478
+    - 28444
+  label: 火門
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3eq042_jc_003-d5.d8d2
+    span:
+    - body
+    - 25480
+    - 26029
+  label: 論
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3eq042_jc_003-d5.d8d3
+    span:
+    - body
+    - 26029
+    - 26082
+  label: 火症脈法
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3eq042_jc_003-d5.d8d4
+    span:
+    - body
+    - 26082
+    - 26262
+  label: 治火大法
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3eq042_jc_003-d5.d8d5
+    span:
+    - body
+    - 26262
+    - 26478
+  label: 丹溪治火活套
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3eq042_jc_003-d5.d8d6
+    span:
+    - body
+    - 26478
+    - 28359
+  label: 治火方
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3eq042_jc_003-d5.d8d7
+    span:
+    - body
+    - 28359
+    - 28444
+  label: 附方
+  type: section
+  level: 3
+- ref:
+    seq: 4
+    marker_id: KR3eq042_jc_004-d6.h1s1
+    span:
+    - body
+    - 0
+    - 10215
+  label: 卷之四
+  type: section
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR3eq042_jc_004-d6d2
+    span:
+    - body
+    - 3
+    - 4808
+  label: 氣門
+  type: section
+  level: 2
+- ref:
+    seq: 4
+    marker_id: KR3eq042_jc_004-d6.d2d2
+    span:
+    - body
+    - 5
+    - 534
+  label: 論
+  type: section
+  level: 3
+- ref:
+    seq: 4
+    marker_id: KR3eq042_jc_004-d6.d2d3
+    span:
+    - body
+    - 534
+    - 588
+  label: 氣脈法
+  type: section
+  level: 3
+- ref:
+    seq: 4
+    marker_id: KR3eq042_jc_004-d6.d2d4
+    span:
+    - body
+    - 588
+    - 658
+  label: 治氣大法
+  type: section
+  level: 3
+- ref:
+    seq: 4
+    marker_id: KR3eq042_jc_004-d6.d2d5
+    span:
+    - body
+    - 658
+    - 1296
+  label: 丹溪治氣活套
+  type: section
+  level: 3
+- ref:
+    seq: 4
+    marker_id: KR3eq042_jc_004-d6.d2d6
+    span:
+    - body
+    - 1296
+    - 4778
+  label: 藥方
+  type: section
+  level: 3
+- ref:
+    seq: 4
+    marker_id: KR3eq042_jc_004-d6.d2d7
+    span:
+    - body
+    - 4778
+    - 4808
+  label: 附方
+  type: section
+  level: 3
+- ref:
+    seq: 4
+    marker_id: KR3eq042_jc_004-d6d3
+    span:
+    - body
+    - 4808
+    - 10215
+  label: 血門
+  type: section
+  level: 2
+- ref:
+    seq: 4
+    marker_id: KR3eq042_jc_004-d6.d3d2
+    span:
+    - body
+    - 4810
+    - 5503
+  label: 論
+  type: section
+  level: 3
+- ref:
+    seq: 4
+    marker_id: KR3eq042_jc_004-d6.d3d3
+    span:
+    - body
+    - 5503
+    - 5573
+  label: 血症脈法
+  type: section
+  level: 3
+- ref:
+    seq: 4
+    marker_id: KR3eq042_jc_004-d6.d3d4
+    span:
+    - body
+    - 5573
+    - 5935
+  label: 治血大法
+  type: section
+  level: 3
+- ref:
+    seq: 4
+    marker_id: KR3eq042_jc_004-d6.d3d5
+    span:
+    - body
+    - 5935
+    - 6994
+  label: 丹溪治血症活套
+  type: section
+  level: 3
+- ref:
+    seq: 4
+    marker_id: KR3eq042_jc_004-d6.d3d6
+    span:
+    - body
+    - 6994
+    - 10215
+  label: 治血方
+  type: section
+  level: 3
+- ref:
+    seq: 5
+    marker_id: KR3eq042_jc_005-d7.h1s1
+    span:
+    - body
+    - 0
+    - 23824
+  label: 卷之五
+  type: section
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR3eq042_jc_005-d7d2
+    span:
+    - body
+    - 3
+    - 5297
+  label: 內傷門
+  type: section
+  level: 2
+- ref:
+    seq: 5
+    marker_id: KR3eq042_jc_005-d7.d2d2
+    span:
+    - body
+    - 6
+    - 677
+  label: 論
+  type: section
+  level: 3
+- ref:
+    seq: 5
+    marker_id: KR3eq042_jc_005-d7.d2d3
+    span:
+    - body
+    - 677
+    - 863
+  label: 內傷脈法
+  type: section
+  level: 3
+- ref:
+    seq: 5
+    marker_id: KR3eq042_jc_005-d7.d2d4
+    span:
+    - body
+    - 863
+    - 988
+  label: 治內傷大法
+  type: section
+  level: 3
+- ref:
+    seq: 5
+    marker_id: KR3eq042_jc_005-d7.d2d5
+    span:
+    - body
+    - 988
+    - 1155
+  label: 丹溪治內傷活套
+  type: section
+  level: 3
+- ref:
+    seq: 5
+    marker_id: KR3eq042_jc_005-d7.d2d6
+    span:
+    - body
+    - 1155
+    - 5297
+  label: 治內傷方
+  type: section
+  level: 3
+- ref:
+    seq: 5
+    marker_id: KR3eq042_jc_005-d7d3
+    span:
+    - body
+    - 5297
+    - 9159
+  label: 虛損門
+  type: section
+  level: 2
+- ref:
+    seq: 5
+    marker_id: KR3eq042_jc_005-d7.d3d2
+    span:
+    - body
+    - 5300
+    - 5752
+  label: 論
+  type: section
+  level: 3
+- ref:
+    seq: 5
+    marker_id: KR3eq042_jc_005-d7.d3d3
+    span:
+    - body
+    - 5752
+    - 5829
+  label: 虛損脈法
+  type: section
+  level: 3
+- ref:
+    seq: 5
+    marker_id: KR3eq042_jc_005-d7.d3d4
+    span:
+    - body
+    - 5829
+    - 5901
+  label: 治虛損大法
+  type: section
+  level: 3
+- ref:
+    seq: 5
+    marker_id: KR3eq042_jc_005-d7.d3d5
+    span:
+    - body
+    - 5901
+    - 6150
+  label: 丹溪治虛損活套
+  type: section
+  level: 3
+- ref:
+    seq: 5
+    marker_id: KR3eq042_jc_005-d7.d3d6
+    span:
+    - body
+    - 6150
+    - 9119
+  label: 治虛損方
+  type: section
+  level: 3
+- ref:
+    seq: 5
+    marker_id: KR3eq042_jc_005-d7.d3d7
+    span:
+    - body
+    - 9119
+    - 9159
+  label: 附方
+  type: section
+  level: 3
+- ref:
+    seq: 5
+    marker_id: KR3eq042_jc_005-d7d4
+    span:
+    - body
+    - 9159
+    - 13186
+  label: 癆瘵門
+  type: section
+  level: 2
+- ref:
+    seq: 5
+    marker_id: KR3eq042_jc_005-d7.d4d2
+    span:
+    - body
+    - 9162
+    - 9298
+  label: 論
+  type: section
+  level: 3
+- ref:
+    seq: 5
+    marker_id: KR3eq042_jc_005-d7.d4d3
+    span:
+    - body
+    - 9298
+    - 9360
+  label: 癆瘵脈法
+  type: section
+  level: 3
+- ref:
+    seq: 5
+    marker_id: KR3eq042_jc_005-d7.d4d4
+    span:
+    - body
+    - 9360
+    - 9473
+  label: 治癆瘵大法
+  type: section
+  level: 3
+- ref:
+    seq: 5
+    marker_id: KR3eq042_jc_005-d7.d4d5
+    span:
+    - body
+    - 9473
+    - 9815
+  label: 丹溪治癆瘵活套
+  type: section
+  level: 3
+- ref:
+    seq: 5
+    marker_id: KR3eq042_jc_005-d7.d4d6
+    span:
+    - body
+    - 9815
+    - 13156
+  label: 治癆瘵方
+  type: section
+  level: 3
+- ref:
+    seq: 5
+    marker_id: KR3eq042_jc_005-d7.d4d7
+    span:
+    - body
+    - 13156
+    - 13186
+  label: 附方
+  type: section
+  level: 3
+- ref:
+    seq: 5
+    marker_id: KR3eq042_jc_005-d7d5
+    span:
+    - body
+    - 13186
+    - 18606
+  label: 咳嗽門
+  type: section
+  level: 2
+- ref:
+    seq: 5
+    marker_id: KR3eq042_jc_005-d7.d5d2
+    span:
+    - body
+    - 13189
+    - 13896
+  label: 論
+  type: section
+  level: 3
+- ref:
+    seq: 5
+    marker_id: KR3eq042_jc_005-d7.d5d3
+    span:
+    - body
+    - 13896
+    - 13996
+  label: 咳嗽脈法
+  type: section
+  level: 3
+- ref:
+    seq: 5
+    marker_id: KR3eq042_jc_005-d7.d5d4
+    span:
+    - body
+    - 13996
+    - 14790
+  label: 治咳嗽大法
+  type: section
+  level: 3
+- ref:
+    seq: 5
+    marker_id: KR3eq042_jc_005-d7.d5d5
+    span:
+    - body
+    - 14790
+    - 15252
+  label: 丹溪治咳嗽活套
+  type: section
+  level: 3
+- ref:
+    seq: 5
+    marker_id: KR3eq042_jc_005-d7.d5d6
+    span:
+    - body
+    - 15252
+    - 18475
+  label: 治咳嗽方
+  type: section
+  level: 3
+- ref:
+    seq: 5
+    marker_id: KR3eq042_jc_005-d7.d5d7
+    span:
+    - body
+    - 18475
+    - 18606
+  label: 附方
+  type: section
+  level: 3
+- ref:
+    seq: 5
+    marker_id: KR3eq042_jc_005-d7d6
+    span:
+    - body
+    - 18606
+    - 23824
+  label: 痰門
+  type: section
+  level: 2
+- ref:
+    seq: 5
+    marker_id: KR3eq042_jc_005-d7.d6d2
+    span:
+    - body
+    - 18608
+    - 19028
+  label: 論
+  type: section
+  level: 3
+- ref:
+    seq: 5
+    marker_id: KR3eq042_jc_005-d7.d6d3
+    span:
+    - body
+    - 19028
+    - 19178
+  label: 痰症脈法
+  type: section
+  level: 3
+- ref:
+    seq: 5
+    marker_id: KR3eq042_jc_005-d7.d6d4
+    span:
+    - body
+    - 19178
+    - 19934
+  label: 治痰飲大法
+  type: section
+  level: 3
+- ref:
+    seq: 5
+    marker_id: KR3eq042_jc_005-d7.d6d5
+    span:
+    - body
+    - 19934
+    - 20503
+  label: 丹溪治痰活套
+  type: section
+  level: 3
+- ref:
+    seq: 5
+    marker_id: KR3eq042_jc_005-d7.d6d6
+    span:
+    - body
+    - 20503
+    - 23778
+  label: 治痰症方
+  type: section
+  level: 3
+- ref:
+    seq: 5
+    marker_id: KR3eq042_jc_005-d7.d6d7
+    span:
+    - body
+    - 23778
+    - 23824
+  label: 附方
+  type: section
+  level: 3
+- ref:
+    seq: 6
+    marker_id: KR3eq042_jc_006-d8.h1s1
+    span:
+    - body
+    - 0
+    - 19525
+  label: 卷之六
+  type: section
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR3eq042_jc_006-d8d2
+    span:
+    - body
+    - 3
+    - 3966
+  label: 瀉門
+  type: section
+  level: 2
+- ref:
+    seq: 6
+    marker_id: KR3eq042_jc_006-d8.d2d2
+    span:
+    - body
+    - 5
+    - 489
+  label: 論
+  type: section
+  level: 3
+- ref:
+    seq: 6
+    marker_id: KR3eq042_jc_006-d8.d2d3
+    span:
+    - body
+    - 489
+    - 584
+  label: 瀉症脈法
+  type: section
+  level: 3
+- ref:
+    seq: 6
+    marker_id: KR3eq042_jc_006-d8.d2d4
+    span:
+    - body
+    - 584
+    - 1092
+  label: 治瀉大法
+  type: section
+  level: 3
+- ref:
+    seq: 6
+    marker_id: KR3eq042_jc_006-d8.d2d5
+    span:
+    - body
+    - 1092
+    - 1768
+  label: 丹溪治泄活套
+  type: section
+  level: 3
+- ref:
+    seq: 6
+    marker_id: KR3eq042_jc_006-d8.d2d6
+    span:
+    - body
+    - 1768
+    - 3828
+  label: 治瀉方
+  type: section
+  level: 3
+- ref:
+    seq: 6
+    marker_id: KR3eq042_jc_006-d8.d2d7
+    span:
+    - body
+    - 3828
+    - 3966
+  label: 附方
+  type: section
+  level: 3
+- ref:
+    seq: 6
+    marker_id: KR3eq042_jc_006-d8d3
+    span:
+    - body
+    - 3966
+    - 8390
+  label: 痢門
+  type: section
+  level: 2
+- ref:
+    seq: 6
+    marker_id: KR3eq042_jc_006-d8.d3d2
+    span:
+    - body
+    - 3968
+    - 4387
+  label: 論
+  type: section
+  level: 3
+- ref:
+    seq: 6
+    marker_id: KR3eq042_jc_006-d8.d3d3
+    span:
+    - body
+    - 4387
+    - 4430
+  label: 痢脈法
+  type: section
+  level: 3
+- ref:
+    seq: 6
+    marker_id: KR3eq042_jc_006-d8.d3d4
+    span:
+    - body
+    - 4430
+    - 4673
+  label: 治痢大法
+  type: section
+  level: 3
+- ref:
+    seq: 6
+    marker_id: KR3eq042_jc_006-d8.d3d5
+    span:
+    - body
+    - 4673
+    - 5726
+  label: 丹溪治痢活套
+  type: section
+  level: 3
+- ref:
+    seq: 6
+    marker_id: KR3eq042_jc_006-d8.d3d6
+    span:
+    - body
+    - 5726
+    - 8260
+  label: 治痢方
+  type: section
+  level: 3
+- ref:
+    seq: 6
+    marker_id: KR3eq042_jc_006-d8.d3d7
+    span:
+    - body
+    - 8260
+    - 8390
+  label: 附方
+  type: section
+  level: 3
+- ref:
+    seq: 6
+    marker_id: KR3eq042_jc_006-d8d4
+    span:
+    - body
+    - 8390
+    - 10299
+  label: 痿症門
+  type: section
+  level: 2
+- ref:
+    seq: 6
+    marker_id: KR3eq042_jc_006-d8.d4d2
+    span:
+    - body
+    - 8393
+    - 8767
+  label: 論
+  type: section
+  level: 3
+- ref:
+    seq: 6
+    marker_id: KR3eq042_jc_006-d8.d4d3
+    span:
+    - body
+    - 8767
+    - 8857
+  label: 痿症脈法
+  type: section
+  level: 3
+- ref:
+    seq: 6
+    marker_id: KR3eq042_jc_006-d8.d4d4
+    span:
+    - body
+    - 8857
+    - 8940
+  label: 治痿大法
+  type: section
+  level: 3
+- ref:
+    seq: 6
+    marker_id: KR3eq042_jc_006-d8.d4d5
+    span:
+    - body
+    - 8940
+    - 9057
+  label: 丹溪治痿活套
+  type: section
+  level: 3
+- ref:
+    seq: 6
+    marker_id: KR3eq042_jc_006-d8.d4d6
+    span:
+    - body
+    - 9057
+    - 10254
+  label: 治痿症方
+  type: section
+  level: 3
+- ref:
+    seq: 6
+    marker_id: KR3eq042_jc_006-d8.d4d7
+    span:
+    - body
+    - 10254
+    - 10299
+  label: 附方
+  type: section
+  level: 3
+- ref:
+    seq: 6
+    marker_id: KR3eq042_jc_006-d8d5
+    span:
+    - body
+    - 10299
+    - 12850
+  label: 三消門
+  type: section
+  level: 2
+- ref:
+    seq: 6
+    marker_id: KR3eq042_jc_006-d8.d5d2
+    span:
+    - body
+    - 10302
+    - 10599
+  label: 論
+  type: section
+  level: 3
+- ref:
+    seq: 6
+    marker_id: KR3eq042_jc_006-d8.d5d3
+    span:
+    - body
+    - 10599
+    - 10749
+  label: 三消脈法
+  type: section
+  level: 3
+- ref:
+    seq: 6
+    marker_id: KR3eq042_jc_006-d8.d5d4
+    span:
+    - body
+    - 10749
+    - 10993
+  label: 治三消大法
+  type: section
+  level: 3
+- ref:
+    seq: 6
+    marker_id: KR3eq042_jc_006-d8.d5d5
+    span:
+    - body
+    - 10993
+    - 11257
+  label: 丹溪治三消活套
+  type: section
+  level: 3
+- ref:
+    seq: 6
+    marker_id: KR3eq042_jc_006-d8.d5d6
+    span:
+    - body
+    - 11257
+    - 12835
+  label: 治三消方
+  type: section
+  level: 3
+- ref:
+    seq: 6
+    marker_id: KR3eq042_jc_006-d8.d5d7
+    span:
+    - body
+    - 12835
+    - 12850
+  label: 附方
+  type: section
+  level: 3
+- ref:
+    seq: 6
+    marker_id: KR3eq042_jc_006-d8d6
+    span:
+    - body
+    - 12850
+    - 17301
+  label: 積聚門
+  type: section
+  level: 2
+- ref:
+    seq: 6
+    marker_id: KR3eq042_jc_006-d8.d6d2
+    span:
+    - body
+    - 12853
+    - 13556
+  label: 論
+  type: section
+  level: 3
+- ref:
+    seq: 6
+    marker_id: KR3eq042_jc_006-d8.d6d3
+    span:
+    - body
+    - 13556
+    - 13727
+  label: 積聚脈法
+  type: section
+  level: 3
+- ref:
+    seq: 6
+    marker_id: KR3eq042_jc_006-d8.d6d4
+    span:
+    - body
+    - 13727
+    - 13972
+  label: 治積聚大法
+  type: section
+  level: 3
+- ref:
+    seq: 6
+    marker_id: KR3eq042_jc_006-d8.d6d5
+    span:
+    - body
+    - 13972
+    - 14220
+  label: 丹溪治積聚活套
+  type: section
+  level: 3
+- ref:
+    seq: 6
+    marker_id: KR3eq042_jc_006-d8.d6d6
+    span:
+    - body
+    - 14220
+    - 17274
+  label: 治積聚方
+  type: section
+  level: 3
+- ref:
+    seq: 6
+    marker_id: KR3eq042_jc_006-d8.d6d7
+    span:
+    - body
+    - 17274
+    - 17301
+  label: 附方
+  type: section
+  level: 3
+- ref:
+    seq: 6
+    marker_id: KR3eq042_jc_006-d8d7
+    span:
+    - body
+    - 17301
+    - 19525
+  label: 噎膈反胃門
+  type: section
+  level: 2
+- ref:
+    seq: 6
+    marker_id: KR3eq042_jc_006-d8.d7d2
+    span:
+    - body
+    - 17306
+    - 17714
+  label: 論
+  type: section
+  level: 3
+- ref:
+    seq: 6
+    marker_id: KR3eq042_jc_006-d8.d7d3
+    span:
+    - body
+    - 17714
+    - 17907
+  label: 膈噎反胃脈法
+  type: section
+  level: 3
+- ref:
+    seq: 6
+    marker_id: KR3eq042_jc_006-d8.d7d4
+    span:
+    - body
+    - 17907
+    - 17976
+  label: 治噎膈反胃大法
+  type: section
+  level: 3
+- ref:
+    seq: 6
+    marker_id: KR3eq042_jc_006-d8.d7d5
+    span:
+    - body
+    - 17976
+    - 18347
+  label: 丹溪治噎膈反胃活套
+  type: section
+  level: 3
+- ref:
+    seq: 6
+    marker_id: KR3eq042_jc_006-d8.d7d6
+    span:
+    - body
+    - 18347
+    - 19323
+  label: 治膈噎反胃方
+  type: section
+  level: 3
+- ref:
+    seq: 6
+    marker_id: KR3eq042_jc_006-d8.d7d7
+    span:
+    - body
+    - 19323
+    - 19525
+  label: 附方
+  type: section
+  level: 3
+- ref:
+    seq: 7
+    marker_id: KR3eq042_jc_007-d9.h1s1
+    span:
+    - body
+    - 0
+    - 23127
+  label: 卷之七
+  type: section
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR3eq042_jc_007-d9d2
+    span:
+    - body
+    - 3
+    - 3243
+  label: 頭痛門
+  type: section
+  level: 2
+- ref:
+    seq: 7
+    marker_id: KR3eq042_jc_007-d9.d2d2
+    span:
+    - body
+    - 6
+    - 734
+  label: 論
+  type: section
+  level: 3
+- ref:
+    seq: 7
+    marker_id: KR3eq042_jc_007-d9.d2d3
+    span:
+    - body
+    - 734
+    - 808
+  label: 頭痛脈法
+  type: section
+  level: 3
+- ref:
+    seq: 7
+    marker_id: KR3eq042_jc_007-d9.d2d4
+    span:
+    - body
+    - 808
+    - 1138
+  label: 治頭痛大法
+  type: section
+  level: 3
+- ref:
+    seq: 7
+    marker_id: KR3eq042_jc_007-d9.d2d5
+    span:
+    - body
+    - 1138
+    - 1374
+  label: 丹溪治頭痛活套
+  type: section
+  level: 3
+- ref:
+    seq: 7
+    marker_id: KR3eq042_jc_007-d9.d2d6
+    span:
+    - body
+    - 1374
+    - 3160
+  label: 治頭痛方
+  type: section
+  level: 3
+- ref:
+    seq: 7
+    marker_id: KR3eq042_jc_007-d9.d2d7
+    span:
+    - body
+    - 3160
+    - 3243
+  label: 附方
+  type: section
+  level: 3
+- ref:
+    seq: 7
+    marker_id: KR3eq042_jc_007-d9d3
+    span:
+    - body
+    - 3243
+    - 4225
+  label: 眩暈門
+  type: section
+  level: 2
+- ref:
+    seq: 7
+    marker_id: KR3eq042_jc_007-d9.d3d2
+    span:
+    - body
+    - 3246
+    - 3623
+  label: 論
+  type: section
+  level: 3
+- ref:
+    seq: 7
+    marker_id: KR3eq042_jc_007-d9.d3d3
+    span:
+    - body
+    - 3623
+    - 3665
+  label: 眩暈脈法
+  type: section
+  level: 3
+- ref:
+    seq: 7
+    marker_id: KR3eq042_jc_007-d9.d3d4
+    span:
+    - body
+    - 3665
+    - 3950
+  label: 治眩暈大法
+  type: section
+  level: 3
+- ref:
+    seq: 7
+    marker_id: KR3eq042_jc_007-d9.d3d5
+    span:
+    - body
+    - 3950
+    - 4225
+  label: 丹溪治眩暈活套
+  type: section
+  level: 3
+- ref:
+    seq: 7
+    marker_id: KR3eq042_jc_007-d9d4
+    span:
+    - body
+    - 4225
+    - 5364
+  label: 治眩暈方
+  type: section
+  level: 2
+- ref:
+    seq: 7
+    marker_id: KR3eq042_jc_007-d9.d4d2
+    span:
+    - body
+    - 4229
+    - 5309
+  label: 芎術湯
+  type: section
+  level: 3
+- ref:
+    seq: 7
+    marker_id: KR3eq042_jc_007-d9.d4d3
+    span:
+    - body
+    - 5309
+    - 5364
+  label: 附方
+  type: section
+  level: 3
+- ref:
+    seq: 7
+    marker_id: KR3eq042_jc_007-d9d5
+    span:
+    - body
+    - 5364
+    - 8667
+  label: 眼目門
+  type: section
+  level: 2
+- ref:
+    seq: 7
+    marker_id: KR3eq042_jc_007-d9.d5d2
+    span:
+    - body
+    - 5367
+    - 5696
+  label: 論
+  type: section
+  level: 3
+- ref:
+    seq: 7
+    marker_id: KR3eq042_jc_007-d9.d5d3
+    span:
+    - body
+    - 5696
+    - 5738
+  label: 眼目脈法
+  type: section
+  level: 3
+- ref:
+    seq: 7
+    marker_id: KR3eq042_jc_007-d9.d5d4
+    span:
+    - body
+    - 5738
+    - 6230
+  label: 治眼目大法
+  type: section
+  level: 3
+- ref:
+    seq: 7
+    marker_id: KR3eq042_jc_007-d9.d5d5
+    span:
+    - body
+    - 6230
+    - 6383
+  label: 丹溪治眼活套
+  type: section
+  level: 3
+- ref:
+    seq: 7
+    marker_id: KR3eq042_jc_007-d9.d5d6
+    span:
+    - body
+    - 6383
+    - 8532
+  label: 治眼藥方
+  type: section
+  level: 3
+- ref:
+    seq: 7
+    marker_id: KR3eq042_jc_007-d9.d5d7
+    span:
+    - body
+    - 8532
+    - 8667
+  label: 附方
+  type: section
+  level: 3
+- ref:
+    seq: 7
+    marker_id: KR3eq042_jc_007-d9d6
+    span:
+    - body
+    - 8667
+    - 9947
+  label: 脅痛門
+  type: section
+  level: 2
+- ref:
+    seq: 7
+    marker_id: KR3eq042_jc_007-d9.d6d2
+    span:
+    - body
+    - 8670
+    - 8883
+  label: 論
+  type: section
+  level: 3
+- ref:
+    seq: 7
+    marker_id: KR3eq042_jc_007-d9.d6d3
+    span:
+    - body
+    - 8883
+    - 8953
+  label: 脅痛脈法
+  type: section
+  level: 3
+- ref:
+    seq: 7
+    marker_id: KR3eq042_jc_007-d9.d6d4
+    span:
+    - body
+    - 8953
+    - 9349
+  label: 治脅痛大法
+  type: section
+  level: 3
+- ref:
+    seq: 7
+    marker_id: KR3eq042_jc_007-d9.d6d5
+    span:
+    - body
+    - 9349
+    - 9504
+  label: 丹溪治脅痛活套
+  type: section
+  level: 3
+- ref:
+    seq: 7
+    marker_id: KR3eq042_jc_007-d9.d6d6
+    span:
+    - body
+    - 9504
+    - 9886
+  label: 治脅痛藥方
+  type: section
+  level: 3
+- ref:
+    seq: 7
+    marker_id: KR3eq042_jc_007-d9.d6d7
+    span:
+    - body
+    - 9886
+    - 9947
+  label: 附方
+  type: section
+  level: 3
+- ref:
+    seq: 7
+    marker_id: KR3eq042_jc_007-d9d7
+    span:
+    - body
+    - 9947
+    - 13297
+  label: 心痛門
+  type: section
+  level: 2
+- ref:
+    seq: 7
+    marker_id: KR3eq042_jc_007-d9.d7d2
+    span:
+    - body
+    - 9950
+    - 10316
+  label: 論
+  type: section
+  level: 3
+- ref:
+    seq: 7
+    marker_id: KR3eq042_jc_007-d9.d7d3
+    span:
+    - body
+    - 10316
+    - 10378
+  label: 心痛脈法
+  type: section
+  level: 3
+- ref:
+    seq: 7
+    marker_id: KR3eq042_jc_007-d9.d7d4
+    span:
+    - body
+    - 10378
+    - 10973
+  label: 治心痛大法
+  type: section
+  level: 3
+- ref:
+    seq: 7
+    marker_id: KR3eq042_jc_007-d9.d7d5
+    span:
+    - body
+    - 10973
+    - 11510
+  label: 丹溪治心痛活套
+  type: section
+  level: 3
+- ref:
+    seq: 7
+    marker_id: KR3eq042_jc_007-d9.d7d6
+    span:
+    - body
+    - 11510
+    - 13170
+  label: 治心痛方
+  type: section
+  level: 3
+- ref:
+    seq: 7
+    marker_id: KR3eq042_jc_007-d9.d7d7
+    span:
+    - body
+    - 13170
+    - 13297
+  label: 附方
+  type: section
+  level: 3
+- ref:
+    seq: 7
+    marker_id: KR3eq042_jc_007-d9d8
+    span:
+    - body
+    - 13297
+    - 15567
+  label: 肚腹門
+  type: section
+  level: 2
+- ref:
+    seq: 7
+    marker_id: KR3eq042_jc_007-d9.d8d2
+    span:
+    - body
+    - 13300
+    - 13572
+  label: 論
+  type: section
+  level: 3
+- ref:
+    seq: 7
+    marker_id: KR3eq042_jc_007-d9.d8d3
+    span:
+    - body
+    - 13572
+    - 13657
+  label: 腹痛脈法
+  type: section
+  level: 3
+- ref:
+    seq: 7
+    marker_id: KR3eq042_jc_007-d9.d8d4
+    span:
+    - body
+    - 13657
+    - 14093
+  label: 治腹痛大法
+  type: section
+  level: 3
+- ref:
+    seq: 7
+    marker_id: KR3eq042_jc_007-d9.d8d5
+    span:
+    - body
+    - 14093
+    - 14466
+  label: 丹溪治腹痛活套
+  type: section
+  level: 3
+- ref:
+    seq: 7
+    marker_id: KR3eq042_jc_007-d9.d8d6
+    span:
+    - body
+    - 14466
+    - 15321
+  label: 治腹痛方
+  type: section
+  level: 3
+- ref:
+    seq: 7
+    marker_id: KR3eq042_jc_007-d9.d8d7
+    span:
+    - body
+    - 15321
+    - 15567
+  label: 附方
+  type: section
+  level: 3
+- ref:
+    seq: 7
+    marker_id: KR3eq042_jc_007-d9d9
+    span:
+    - body
+    - 15567
+    - 17072
+  label: 耳症門
+  type: section
+  level: 2
+- ref:
+    seq: 7
+    marker_id: KR3eq042_jc_007-d9.d9d2
+    span:
+    - body
+    - 15570
+    - 15757
+  label: 論
+  type: section
+  level: 3
+- ref:
+    seq: 7
+    marker_id: KR3eq042_jc_007-d9.d9d3
+    span:
+    - body
+    - 15757
+    - 15821
+  label: 耳症脈法
+  type: section
+  level: 3
+- ref:
+    seq: 7
+    marker_id: KR3eq042_jc_007-d9.d9d4
+    span:
+    - body
+    - 15821
+    - 16228
+  label: 治耳聾大法
+  type: section
+  level: 3
+- ref:
+    seq: 7
+    marker_id: KR3eq042_jc_007-d9.d9d5
+    span:
+    - body
+    - 16228
+    - 16379
+  label: 丹溪治耳聾活套
+  type: section
+  level: 3
+- ref:
+    seq: 7
+    marker_id: KR3eq042_jc_007-d9.d9d6
+    span:
+    - body
+    - 16379
+    - 16967
+  label: 治耳症方
+  type: section
+  level: 3
+- ref:
+    seq: 7
+    marker_id: KR3eq042_jc_007-d9.d9d7
+    span:
+    - body
+    - 16967
+    - 17072
+  label: 附方
+  type: section
+  level: 3
+- ref:
+    seq: 7
+    marker_id: KR3eq042_jc_007-d9d10
+    span:
+    - body
+    - 17072
+    - 17933
+  label: 鼻門
+  type: section
+  level: 2
+- ref:
+    seq: 7
+    marker_id: KR3eq042_jc_007-d9.d10d2
+    span:
+    - body
+    - 17074
+    - 17209
+  label: 論
+  type: section
+  level: 3
+- ref:
+    seq: 7
+    marker_id: KR3eq042_jc_007-d9.d10d3
+    span:
+    - body
+    - 17209
+    - 17239
+  label: 鼻症脈法
+  type: section
+  level: 3
+- ref:
+    seq: 7
+    marker_id: KR3eq042_jc_007-d9.d10d4
+    span:
+    - body
+    - 17239
+    - 17466
+  label: 治鼻症大法
+  type: section
+  level: 3
+- ref:
+    seq: 7
+    marker_id: KR3eq042_jc_007-d9.d10d5
+    span:
+    - body
+    - 17466
+    - 17646
+  label: 丹溪治鼻症活套
+  type: section
+  level: 3
+- ref:
+    seq: 7
+    marker_id: KR3eq042_jc_007-d9.d10d6
+    span:
+    - body
+    - 17646
+    - 17905
+  label: 治鼻症藥方
+  type: section
+  level: 3
+- ref:
+    seq: 7
+    marker_id: KR3eq042_jc_007-d9.d10d7
+    span:
+    - body
+    - 17905
+    - 17933
+  label: 附方
+  type: section
+  level: 3
+- ref:
+    seq: 7
+    marker_id: KR3eq042_jc_007-d9d11
+    span:
+    - body
+    - 17933
+    - 19274
+  label: 牙齒門
+  type: section
+  level: 2
+- ref:
+    seq: 7
+    marker_id: KR3eq042_jc_007-d9.d11d2
+    span:
+    - body
+    - 17936
+    - 18249
+  label: 論
+  type: section
+  level: 3
+- ref:
+    seq: 7
+    marker_id: KR3eq042_jc_007-d9.d11d3
+    span:
+    - body
+    - 18249
+    - 18285
+  label: 齒痛脈法
+  type: section
+  level: 3
+- ref:
+    seq: 7
+    marker_id: KR3eq042_jc_007-d9.d11d4
+    span:
+    - body
+    - 18285
+    - 18418
+  label: 治齒大法
+  type: section
+  level: 3
+- ref:
+    seq: 7
+    marker_id: KR3eq042_jc_007-d9.d11d5
+    span:
+    - body
+    - 18418
+    - 18504
+  label: 丹溪治齒活套
+  type: section
+  level: 3
+- ref:
+    seq: 7
+    marker_id: KR3eq042_jc_007-d9.d11d6
+    span:
+    - body
+    - 18504
+    - 19198
+  label: 治齒痛方
+  type: section
+  level: 3
+- ref:
+    seq: 7
+    marker_id: KR3eq042_jc_007-d9.d11d7
+    span:
+    - body
+    - 19198
+    - 19274
+  label: 附方
+  type: section
+  level: 3
+- ref:
+    seq: 7
+    marker_id: KR3eq042_jc_007-d9d12
+    span:
+    - body
+    - 19274
+    - 21746
+  label: 腰症門
+  type: section
+  level: 2
+- ref:
+    seq: 7
+    marker_id: KR3eq042_jc_007-d9.d12d2
+    span:
+    - body
+    - 19277
+    - 19681
+  label: 論
+  type: section
+  level: 3
+- ref:
+    seq: 7
+    marker_id: KR3eq042_jc_007-d9.d12d3
+    span:
+    - body
+    - 19681
+    - 19759
+  label: 腰症脈法
+  type: section
+  level: 3
+- ref:
+    seq: 7
+    marker_id: KR3eq042_jc_007-d9.d12d4
+    span:
+    - body
+    - 19759
+    - 20037
+  label: 治腰痛大法
+  type: section
+  level: 3
+- ref:
+    seq: 7
+    marker_id: KR3eq042_jc_007-d9.d12d5
+    span:
+    - body
+    - 20037
+    - 20411
+  label: 丹溪治腰症活套
+  type: section
+  level: 3
+- ref:
+    seq: 7
+    marker_id: KR3eq042_jc_007-d9.d12d6
+    span:
+    - body
+    - 20411
+    - 21602
+  label: 治腰痛方
+  type: section
+  level: 3
+- ref:
+    seq: 7
+    marker_id: KR3eq042_jc_007-d9.d12d7
+    span:
+    - body
+    - 21602
+    - 21746
+  label: 附方
+  type: section
+  level: 3
+- ref:
+    seq: 7
+    marker_id: KR3eq042_jc_007-d9d13
+    span:
+    - body
+    - 21746
+    - 23127
+  label: 口症門
+  type: section
+  level: 2
+- ref:
+    seq: 7
+    marker_id: KR3eq042_jc_007-d9.d13d2
+    span:
+    - body
+    - 21749
+    - 21986
+  label: 論
+  type: section
+  level: 3
+- ref:
+    seq: 7
+    marker_id: KR3eq042_jc_007-d9.d13d3
+    span:
+    - body
+    - 21986
+    - 22059
+  label: 口症脈法
+  type: section
+  level: 3
+- ref:
+    seq: 7
+    marker_id: KR3eq042_jc_007-d9.d13d4
+    span:
+    - body
+    - 22059
+    - 22145
+  label: 治口症大法
+  type: section
+  level: 3
+- ref:
+    seq: 7
+    marker_id: KR3eq042_jc_007-d9.d13d5
+    span:
+    - body
+    - 22145
+    - 22335
+  label: 丹溪治口症活套
+  type: section
+  level: 3
+- ref:
+    seq: 7
+    marker_id: KR3eq042_jc_007-d9.d13d6
+    span:
+    - body
+    - 22335
+    - 22875
+  label: 治口症方
+  type: section
+  level: 3
+- ref:
+    seq: 7
+    marker_id: KR3eq042_jc_007-d9.d13d7
+    span:
+    - body
+    - 22875
+    - 23127
+  label: 附方
+  type: section
+  level: 3
+- ref:
+    seq: 8
+    marker_id: KR3eq042_jc_008-d10.h1s1
+    span:
+    - body
+    - 0
+    - 16364
+  label: 卷之八
+  type: section
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR3eq042_jc_008-d10d2
+    span:
+    - body
+    - 3
+    - 2387
+  label: 腳氣門
+  type: section
+  level: 2
+- ref:
+    seq: 8
+    marker_id: KR3eq042_jc_008-d10.d2d2
+    span:
+    - body
+    - 6
+    - 347
+  label: 論
+  type: section
+  level: 3
+- ref:
+    seq: 8
+    marker_id: KR3eq042_jc_008-d10.d2d3
+    span:
+    - body
+    - 347
+    - 392
+  label: 腳氣脈法
+  type: section
+  level: 3
+- ref:
+    seq: 8
+    marker_id: KR3eq042_jc_008-d10.d2d4
+    span:
+    - body
+    - 392
+    - 697
+  label: 治腳氣大法
+  type: section
+  level: 3
+- ref:
+    seq: 8
+    marker_id: KR3eq042_jc_008-d10.d2d5
+    span:
+    - body
+    - 697
+    - 882
+  label: 丹溪治腳氣活套
+  type: section
+  level: 3
+- ref:
+    seq: 8
+    marker_id: KR3eq042_jc_008-d10.d2d6
+    span:
+    - body
+    - 882
+    - 2226
+  label: 治腳氣方
+  type: section
+  level: 3
+- ref:
+    seq: 8
+    marker_id: KR3eq042_jc_008-d10.d2d7
+    span:
+    - body
+    - 2226
+    - 2387
+  label: 附方
+  type: section
+  level: 3
+- ref:
+    seq: 8
+    marker_id: KR3eq042_jc_008-d10d3
+    span:
+    - body
+    - 2387
+    - 3802
+  label: 瘟疫門
+  type: section
+  level: 2
+- ref:
+    seq: 8
+    marker_id: KR3eq042_jc_008-d10.d3d2
+    span:
+    - body
+    - 2390
+    - 2541
+  label: 論
+  type: section
+  level: 3
+- ref:
+    seq: 8
+    marker_id: KR3eq042_jc_008-d10.d3d3
+    span:
+    - body
+    - 2541
+    - 2659
+  label: 瘟疫脈法
+  type: section
+  level: 3
+- ref:
+    seq: 8
+    marker_id: KR3eq042_jc_008-d10.d3d4
+    span:
+    - body
+    - 2659
+    - 2736
+  label: 治瘟疫大法
+  type: section
+  level: 3
+- ref:
+    seq: 8
+    marker_id: KR3eq042_jc_008-d10.d3d5
+    span:
+    - body
+    - 2736
+    - 3252
+  label: 丹溪治瘟疫活套
+  type: section
+  level: 3
+- ref:
+    seq: 8
+    marker_id: KR3eq042_jc_008-d10.d3d6
+    span:
+    - body
+    - 3252
+    - 3722
+  label: 治瘟疫方
+  type: section
+  level: 3
+- ref:
+    seq: 8
+    marker_id: KR3eq042_jc_008-d10.d3d7
+    span:
+    - body
+    - 3722
+    - 3802
+  label: 附方
+  type: section
+  level: 3
+- ref:
+    seq: 8
+    marker_id: KR3eq042_jc_008-d10d4
+    span:
+    - body
+    - 3802
+    - 7575
+  label: 瘧門
+  type: section
+  level: 2
+- ref:
+    seq: 8
+    marker_id: KR3eq042_jc_008-d10.d4d2
+    span:
+    - body
+    - 3804
+    - 4115
+  label: 論
+  type: section
+  level: 3
+- ref:
+    seq: 8
+    marker_id: KR3eq042_jc_008-d10.d4d3
+    span:
+    - body
+    - 4115
+    - 4175
+  label: 瘧脈法
+  type: section
+  level: 3
+- ref:
+    seq: 8
+    marker_id: KR3eq042_jc_008-d10.d4d4
+    span:
+    - body
+    - 4175
+    - 5083
+  label: 治瘧大法
+  type: section
+  level: 3
+- ref:
+    seq: 8
+    marker_id: KR3eq042_jc_008-d10.d4d5
+    span:
+    - body
+    - 5083
+    - 5610
+  label: 丹溪治瘧活套
+  type: section
+  level: 3
+- ref:
+    seq: 8
+    marker_id: KR3eq042_jc_008-d10.d4d6
+    span:
+    - body
+    - 5610
+    - 7388
+  label: 治瘧方
+  type: section
+  level: 3
+- ref:
+    seq: 8
+    marker_id: KR3eq042_jc_008-d10.d4d7
+    span:
+    - body
+    - 7388
+    - 7575
+  label: 附方
+  type: section
+  level: 3
+- ref:
+    seq: 8
+    marker_id: KR3eq042_jc_008-d10d5
+    span:
+    - body
+    - 7575
+    - 9772
+  label: 淋閉門
+  type: section
+  level: 2
+- ref:
+    seq: 8
+    marker_id: KR3eq042_jc_008-d10.d5d2
+    span:
+    - body
+    - 7578
+    - 7897
+  label: 論
+  type: section
+  level: 3
+- ref:
+    seq: 8
+    marker_id: KR3eq042_jc_008-d10.d5d3
+    span:
+    - body
+    - 7897
+    - 7977
+  label: 淋症脈法
+  type: section
+  level: 3
+- ref:
+    seq: 8
+    marker_id: KR3eq042_jc_008-d10.d5d4
+    span:
+    - body
+    - 7977
+    - 8297
+  label: 治淋閉大法
+  type: section
+  level: 3
+- ref:
+    seq: 8
+    marker_id: KR3eq042_jc_008-d10.d5d5
+    span:
+    - body
+    - 8297
+    - 8566
+  label: 丹溪治淋閉活套
+  type: section
+  level: 3
+- ref:
+    seq: 8
+    marker_id: KR3eq042_jc_008-d10.d5d6
+    span:
+    - body
+    - 8566
+    - 9717
+  label: 治淋閉方
+  type: section
+  level: 3
+- ref:
+    seq: 8
+    marker_id: KR3eq042_jc_008-d10.d5d7
+    span:
+    - body
+    - 9717
+    - 9772
+  label: 附方
+  type: section
+  level: 3
+- ref:
+    seq: 8
+    marker_id: KR3eq042_jc_008-d10d6
+    span:
+    - body
+    - 9772
+    - 10317
+  label: 小便不通門
+  type: section
+  level: 2
+- ref:
+    seq: 8
+    marker_id: KR3eq042_jc_008-d10.d6d2
+    span:
+    - body
+    - 9777
+    - 9975
+  label: 論
+  type: section
+  level: 3
+- ref:
+    seq: 8
+    marker_id: KR3eq042_jc_008-d10.d6d3
+    span:
+    - body
+    - 9975
+    - 9977
+  label: 脈法
+  type: section
+  level: 3
+- ref:
+    seq: 8
+    marker_id: KR3eq042_jc_008-d10.d6d4
+    span:
+    - body
+    - 9977
+    - 9979
+  label: 治法
+  type: section
+  level: 3
+- ref:
+    seq: 8
+    marker_id: KR3eq042_jc_008-d10.d6d5
+    span:
+    - body
+    - 9979
+    - 9986
+  label: 活套
+  type: section
+  level: 3
+- ref:
+    seq: 8
+    marker_id: KR3eq042_jc_008-d10.d6d6
+    span:
+    - body
+    - 9986
+    - 10299
+  label: 治小便不通方
+  type: section
+  level: 3
+- ref:
+    seq: 8
+    marker_id: KR3eq042_jc_008-d10.d6d7
+    span:
+    - body
+    - 10299
+    - 10317
+  label: 附方
+  type: section
+  level: 3
+- ref:
+    seq: 8
+    marker_id: KR3eq042_jc_008-d10d7
+    span:
+    - body
+    - 10317
+    - 10591
+  label: 小便不禁門
+  type: section
+  level: 2
+- ref:
+    seq: 8
+    marker_id: KR3eq042_jc_008-d10.d7d2
+    span:
+    - body
+    - 10322
+    - 10431
+  label: 論
+  type: section
+  level: 3
+- ref:
+    seq: 8
+    marker_id: KR3eq042_jc_008-d10.d7d3
+    span:
+    - body
+    - 10431
+    - 10433
+  label: 脈法
+  type: section
+  level: 3
+- ref:
+    seq: 8
+    marker_id: KR3eq042_jc_008-d10.d7d4
+    span:
+    - body
+    - 10433
+    - 10435
+  label: 治法
+  type: section
+  level: 3
+- ref:
+    seq: 8
+    marker_id: KR3eq042_jc_008-d10.d7d5
+    span:
+    - body
+    - 10435
+    - 10442
+  label: 活套
+  type: section
+  level: 3
+- ref:
+    seq: 8
+    marker_id: KR3eq042_jc_008-d10.d7d6
+    span:
+    - body
+    - 10442
+    - 10572
+  label: 治小便不禁方
+  type: section
+  level: 3
+- ref:
+    seq: 8
+    marker_id: KR3eq042_jc_008-d10.d7d7
+    span:
+    - body
+    - 10572
+    - 10591
+  label: 附方
+  type: section
+  level: 3
+- ref:
+    seq: 8
+    marker_id: KR3eq042_jc_008-d10d8
+    span:
+    - body
+    - 10591
+    - 12478
+  label: 便濁門附遺精滑泄
+  type: section
+  level: 2
+- ref:
+    seq: 8
+    marker_id: KR3eq042_jc_008-d10.d8d2
+    span:
+    - body
+    - 10599
+    - 10835
+  label: 論
+  type: section
+  level: 3
+- ref:
+    seq: 8
+    marker_id: KR3eq042_jc_008-d10.d8d3
+    span:
+    - body
+    - 10835
+    - 10883
+  label: 便濁遺精脈法
+  type: section
+  level: 3
+- ref:
+    seq: 8
+    marker_id: KR3eq042_jc_008-d10.d8d4
+    span:
+    - body
+    - 10883
+    - 10956
+  label: 治遺精便濁大法
+  type: section
+  level: 3
+- ref:
+    seq: 8
+    marker_id: KR3eq042_jc_008-d10.d8d5
+    span:
+    - body
+    - 10956
+    - 11457
+  label: 丹溪治遺精便濁活套
+  type: section
+  level: 3
+- ref:
+    seq: 8
+    marker_id: KR3eq042_jc_008-d10.d8d6
+    span:
+    - body
+    - 11457
+    - 12424
+  label: 治遺精便濁方
+  type: section
+  level: 3
+- ref:
+    seq: 8
+    marker_id: KR3eq042_jc_008-d10.d8d7
+    span:
+    - body
+    - 12424
+    - 12478
+  label: 附方
+  type: section
+  level: 3
+- ref:
+    seq: 8
+    marker_id: KR3eq042_jc_008-d10d9
+    span:
+    - body
+    - 12478
+    - 13491
+  label: 秘結門
+  type: section
+  level: 2
+- ref:
+    seq: 8
+    marker_id: KR3eq042_jc_008-d10.d9d2
+    span:
+    - body
+    - 12481
+    - 12809
+  label: 論
+  type: section
+  level: 3
+- ref:
+    seq: 8
+    marker_id: KR3eq042_jc_008-d10.d9d3
+    span:
+    - body
+    - 12809
+    - 12849
+  label: 秘結脈法
+  type: section
+  level: 3
+- ref:
+    seq: 8
+    marker_id: KR3eq042_jc_008-d10.d9d4
+    span:
+    - body
+    - 12849
+    - 12951
+  label: 治秘大法
+  type: section
+  level: 3
+- ref:
+    seq: 8
+    marker_id: KR3eq042_jc_008-d10.d9d5
+    span:
+    - body
+    - 12951
+    - 13150
+  label: 丹溪治秘結活套
+  type: section
+  level: 3
+- ref:
+    seq: 8
+    marker_id: KR3eq042_jc_008-d10.d9d6
+    span:
+    - body
+    - 13150
+    - 13408
+  label: 治秘結方
+  type: section
+  level: 3
+- ref:
+    seq: 8
+    marker_id: KR3eq042_jc_008-d10.d9d7
+    span:
+    - body
+    - 13408
+    - 13491
+  label: 附方
+  type: section
+  level: 3
+- ref:
+    seq: 8
+    marker_id: KR3eq042_jc_008-d10d10
+    span:
+    - body
+    - 13491
+    - 14044
+  label: 脫肛門
+  type: section
+  level: 2
+- ref:
+    seq: 8
+    marker_id: KR3eq042_jc_008-d10.d10d2
+    span:
+    - body
+    - 13494
+    - 13589
+  label: 論
+  type: section
+  level: 3
+- ref:
+    seq: 8
+    marker_id: KR3eq042_jc_008-d10.d10d3
+    span:
+    - body
+    - 13589
+    - 13602
+  label: 脫肛脈法
+  type: section
+  level: 3
+- ref:
+    seq: 8
+    marker_id: KR3eq042_jc_008-d10.d10d4
+    span:
+    - body
+    - 13602
+    - 13684
+  label: 治脫肛大法
+  type: section
+  level: 3
+- ref:
+    seq: 8
+    marker_id: KR3eq042_jc_008-d10.d10d5
+    span:
+    - body
+    - 13684
+    - 13791
+  label: 丹溪治脫肛活套
+  type: section
+  level: 3
+- ref:
+    seq: 8
+    marker_id: KR3eq042_jc_008-d10.d10d6
+    span:
+    - body
+    - 13791
+    - 14037
+  label: 治脫肛方
+  type: section
+  level: 3
+- ref:
+    seq: 8
+    marker_id: KR3eq042_jc_008-d10.d10d7
+    span:
+    - body
+    - 14037
+    - 14044
+  label: 附方
+  type: section
+  level: 3
+- ref:
+    seq: 8
+    marker_id: KR3eq042_jc_008-d10d11
+    span:
+    - body
+    - 14044
+    - 16364
+  label: 痞滿門
+  type: section
+  level: 2
+- ref:
+    seq: 8
+    marker_id: KR3eq042_jc_008-d10.d11d2
+    span:
+    - body
+    - 14047
+    - 14496
+  label: 論
+  type: section
+  level: 3
+- ref:
+    seq: 8
+    marker_id: KR3eq042_jc_008-d10.d11d3
+    span:
+    - body
+    - 14496
+    - 14598
+  label: 痞症脈法
+  type: section
+  level: 3
+- ref:
+    seq: 8
+    marker_id: KR3eq042_jc_008-d10.d11d4
+    span:
+    - body
+    - 14598
+    - 14844
+  label: 治痞大法
+  type: section
+  level: 3
+- ref:
+    seq: 8
+    marker_id: KR3eq042_jc_008-d10.d11d5
+    span:
+    - body
+    - 14844
+    - 15049
+  label: 丹溪治痞滿活套
+  type: section
+  level: 3
+- ref:
+    seq: 8
+    marker_id: KR3eq042_jc_008-d10.d11d6
+    span:
+    - body
+    - 15049
+    - 16346
+  label: 治痞滿方
+  type: section
+  level: 3
+- ref:
+    seq: 8
+    marker_id: KR3eq042_jc_008-d10.d11d7
+    span:
+    - body
+    - 16346
+    - 16364
+  label: 附方
+  type: section
+  level: 3
+- ref:
+    seq: 9
+    marker_id: KR3eq042_jc_009-d11.h1s1
+    span:
+    - body
+    - 0
+    - 16683
+  label: 卷之九
+  type: section
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR3eq042_jc_009-d11d2
+    span:
+    - body
+    - 3
+    - 1167
+  label: 痓門
+  type: section
+  level: 2
+- ref:
+    seq: 9
+    marker_id: KR3eq042_jc_009-d11.d2d2
+    span:
+    - body
+    - 5
+    - 341
+  label: 論
+  type: section
+  level: 3
+- ref:
+    seq: 9
+    marker_id: KR3eq042_jc_009-d11.d2d3
+    span:
+    - body
+    - 341
+    - 387
+  label: 痓脈法
+  type: section
+  level: 3
+- ref:
+    seq: 9
+    marker_id: KR3eq042_jc_009-d11.d2d4
+    span:
+    - body
+    - 387
+    - 591
+  label: 治痓大法
+  type: section
+  level: 3
+- ref:
+    seq: 9
+    marker_id: KR3eq042_jc_009-d11.d2d5
+    span:
+    - body
+    - 591
+    - 777
+  label: 丹溪治痓活套
+  type: section
+  level: 3
+- ref:
+    seq: 9
+    marker_id: KR3eq042_jc_009-d11.d2d6
+    span:
+    - body
+    - 777
+    - 1117
+  label: 治痓方
+  type: section
+  level: 3
+- ref:
+    seq: 9
+    marker_id: KR3eq042_jc_009-d11.d2d7
+    span:
+    - body
+    - 1117
+    - 1167
+  label: 附方
+  type: section
+  level: 3
+- ref:
+    seq: 9
+    marker_id: KR3eq042_jc_009-d11d3
+    span:
+    - body
+    - 1167
+    - 2331
+  label: 癇門
+  type: section
+  level: 2
+- ref:
+    seq: 9
+    marker_id: KR3eq042_jc_009-d11.d3d2
+    span:
+    - body
+    - 1169
+    - 1454
+  label: 論
+  type: section
+  level: 3
+- ref:
+    seq: 9
+    marker_id: KR3eq042_jc_009-d11.d3d3
+    span:
+    - body
+    - 1454
+    - 1487
+  label: 癇脈法
+  type: section
+  level: 3
+- ref:
+    seq: 9
+    marker_id: KR3eq042_jc_009-d11.d3d4
+    span:
+    - body
+    - 1487
+    - 1571
+  label: 治癇大法
+  type: section
+  level: 3
+- ref:
+    seq: 9
+    marker_id: KR3eq042_jc_009-d11.d3d5
+    span:
+    - body
+    - 1571
+    - 1664
+  label: 丹溪治癇活套
+  type: section
+  level: 3
+- ref:
+    seq: 9
+    marker_id: KR3eq042_jc_009-d11.d3d6
+    span:
+    - body
+    - 1664
+    - 2331
+  label: 治癇方
+  type: section
+  level: 3
+- ref:
+    seq: 9
+    marker_id: KR3eq042_jc_009-d11d4
+    span:
+    - body
+    - 2331
+    - 5542
+  label: 腫脹門
+  type: section
+  level: 2
+- ref:
+    seq: 9
+    marker_id: KR3eq042_jc_009-d11.d4d2
+    span:
+    - body
+    - 2334
+    - 2684
+  label: 論
+  type: section
+  level: 3
+- ref:
+    seq: 9
+    marker_id: KR3eq042_jc_009-d11.d4d3
+    span:
+    - body
+    - 2684
+    - 2814
+  label: 腫脹脈法
+  type: section
+  level: 3
+- ref:
+    seq: 9
+    marker_id: KR3eq042_jc_009-d11.d4d4
+    span:
+    - body
+    - 2814
+    - 3219
+  label: 治腫脹大法
+  type: section
+  level: 3
+- ref:
+    seq: 9
+    marker_id: KR3eq042_jc_009-d11.d4d5
+    span:
+    - body
+    - 3219
+    - 3489
+  label: 丹溪治腫脹活套
+  type: section
+  level: 3
+- ref:
+    seq: 9
+    marker_id: KR3eq042_jc_009-d11.d4d6
+    span:
+    - body
+    - 3489
+    - 5372
+  label: 治腫脹方
+  type: section
+  level: 3
+- ref:
+    seq: 9
+    marker_id: KR3eq042_jc_009-d11.d4d7
+    span:
+    - body
+    - 5372
+    - 5542
+  label: 附方
+  type: section
+  level: 3
+- ref:
+    seq: 9
+    marker_id: KR3eq042_jc_009-d11d5
+    span:
+    - body
+    - 5542
+    - 6563
+  label: 鬱症門
+  type: section
+  level: 2
+- ref:
+    seq: 9
+    marker_id: KR3eq042_jc_009-d11.d5d2
+    span:
+    - body
+    - 5545
+    - 5801
+  label: 論
+  type: section
+  level: 3
+- ref:
+    seq: 9
+    marker_id: KR3eq042_jc_009-d11.d5d3
+    span:
+    - body
+    - 5801
+    - 5904
+  label: 郁脈法
+  type: section
+  level: 3
+- ref:
+    seq: 9
+    marker_id: KR3eq042_jc_009-d11.d5d4
+    span:
+    - body
+    - 5904
+    - 6139
+  label: 治郁大法
+  type: section
+  level: 3
+- ref:
+    seq: 9
+    marker_id: KR3eq042_jc_009-d11.d5d5
+    span:
+    - body
+    - 6139
+    - 6287
+  label: 丹溪治郁活套
+  type: section
+  level: 3
+- ref:
+    seq: 9
+    marker_id: KR3eq042_jc_009-d11.d5d6
+    span:
+    - body
+    - 6287
+    - 6563
+  label: 治郁方
+  type: section
+  level: 3
+- ref:
+    seq: 9
+    marker_id: KR3eq042_jc_009-d11d6
+    span:
+    - body
+    - 6563
+    - 8606
+  label: 嘔吐門
+  type: section
+  level: 2
+- ref:
+    seq: 9
+    marker_id: KR3eq042_jc_009-d11.d6d2
+    span:
+    - body
+    - 6566
+    - 7126
+  label: 論
+  type: section
+  level: 3
+- ref:
+    seq: 9
+    marker_id: KR3eq042_jc_009-d11.d6d3
+    span:
+    - body
+    - 7126
+    - 7236
+  label: 嘔吐脈法
+  type: section
+  level: 3
+- ref:
+    seq: 9
+    marker_id: KR3eq042_jc_009-d11.d6d4
+    span:
+    - body
+    - 7236
+    - 7532
+  label: 治嘔吐大法
+  type: section
+  level: 3
+- ref:
+    seq: 9
+    marker_id: KR3eq042_jc_009-d11.d6d5
+    span:
+    - body
+    - 7532
+    - 7773
+  label: 丹溪治嘔吐活套
+  type: section
+  level: 3
+- ref:
+    seq: 9
+    marker_id: KR3eq042_jc_009-d11.d6d6
+    span:
+    - body
+    - 7773
+    - 8573
+  label: 治嘔吐方
+  type: section
+  level: 3
+- ref:
+    seq: 9
+    marker_id: KR3eq042_jc_009-d11.d6d7
+    span:
+    - body
+    - 8573
+    - 8606
+  label: 附方
+  type: section
+  level: 3
+- ref:
+    seq: 9
+    marker_id: KR3eq042_jc_009-d11d7
+    span:
+    - body
+    - 8606
+    - 10559
+  label: 哮喘門
+  type: section
+  level: 2
+- ref:
+    seq: 9
+    marker_id: KR3eq042_jc_009-d11.d7d2
+    span:
+    - body
+    - 8609
+    - 8692
+  label: 論
+  type: section
+  level: 3
+- ref:
+    seq: 9
+    marker_id: KR3eq042_jc_009-d11.d7d3
+    span:
+    - body
+    - 8692
+    - 8772
+  label: 哮喘脈法
+  type: section
+  level: 3
+- ref:
+    seq: 9
+    marker_id: KR3eq042_jc_009-d11.d7d4
+    span:
+    - body
+    - 8772
+    - 9090
+  label: 治喘大法
+  type: section
+  level: 3
+- ref:
+    seq: 9
+    marker_id: KR3eq042_jc_009-d11.d7d5
+    span:
+    - body
+    - 9090
+    - 9587
+  label: 丹溪治喘活套
+  type: section
+  level: 3
+- ref:
+    seq: 9
+    marker_id: KR3eq042_jc_009-d11.d7d6
+    span:
+    - body
+    - 9587
+    - 10531
+  label: 治哮喘方
+  type: section
+  level: 3
+- ref:
+    seq: 9
+    marker_id: KR3eq042_jc_009-d11.d7d7
+    span:
+    - body
+    - 10531
+    - 10559
+  label: 附方
+  type: section
+  level: 3
+- ref:
+    seq: 9
+    marker_id: KR3eq042_jc_009-d11d8
+    span:
+    - body
+    - 10559
+    - 13217
+  label: 疝門
+  type: section
+  level: 2
+- ref:
+    seq: 9
+    marker_id: KR3eq042_jc_009-d11.d8d2
+    span:
+    - body
+    - 10561
+    - 11281
+  label: 論
+  type: section
+  level: 3
+- ref:
+    seq: 9
+    marker_id: KR3eq042_jc_009-d11.d8d3
+    span:
+    - body
+    - 11281
+    - 11385
+  label: 疝脈法
+  type: section
+  level: 3
+- ref:
+    seq: 9
+    marker_id: KR3eq042_jc_009-d11.d8d4
+    span:
+    - body
+    - 11385
+    - 11513
+  label: 治疝大法
+  type: section
+  level: 3
+- ref:
+    seq: 9
+    marker_id: KR3eq042_jc_009-d11.d8d5
+    span:
+    - body
+    - 11513
+    - 11737
+  label: 丹溪治疝活套
+  type: section
+  level: 3
+- ref:
+    seq: 9
+    marker_id: KR3eq042_jc_009-d11.d8d6
+    span:
+    - body
+    - 11737
+    - 13143
+  label: 治疝方
+  type: section
+  level: 3
+- ref:
+    seq: 9
+    marker_id: KR3eq042_jc_009-d11.d8d7
+    span:
+    - body
+    - 13143
+    - 13217
+  label: 附方
+  type: section
+  level: 3
+- ref:
+    seq: 9
+    marker_id: KR3eq042_jc_009-d11d9
+    span:
+    - body
+    - 13217
+    - 14769
+  label: 汗門
+  type: section
+  level: 2
+- ref:
+    seq: 9
+    marker_id: KR3eq042_jc_009-d11.d9d2
+    span:
+    - body
+    - 13219
+    - 13481
+  label: 論
+  type: section
+  level: 3
+- ref:
+    seq: 9
+    marker_id: KR3eq042_jc_009-d11.d9d3
+    span:
+    - body
+    - 13481
+    - 13529
+  label: 汗脈法
+  type: section
+  level: 3
+- ref:
+    seq: 9
+    marker_id: KR3eq042_jc_009-d11.d9d4
+    span:
+    - body
+    - 13529
+    - 13622
+  label: 治汗大法
+  type: section
+  level: 3
+- ref:
+    seq: 9
+    marker_id: KR3eq042_jc_009-d11.d9d5
+    span:
+    - body
+    - 13622
+    - 14012
+  label: 丹溪治汗活套
+  type: section
+  level: 3
+- ref:
+    seq: 9
+    marker_id: KR3eq042_jc_009-d11.d9d6
+    span:
+    - body
+    - 14012
+    - 14731
+  label: 治汗方
+  type: section
+  level: 3
+- ref:
+    seq: 9
+    marker_id: KR3eq042_jc_009-d11.d9d7
+    span:
+    - body
+    - 14731
+    - 14769
+  label: 附方
+  type: section
+  level: 3
+- ref:
+    seq: 9
+    marker_id: KR3eq042_jc_009-d11d10
+    span:
+    - body
+    - 14769
+    - 15853
+  label: 怔忡驚悸門
+  type: section
+  level: 2
+- ref:
+    seq: 9
+    marker_id: KR3eq042_jc_009-d11.d10d2
+    span:
+    - body
+    - 14774
+    - 14887
+  label: 論
+  type: section
+  level: 3
+- ref:
+    seq: 9
+    marker_id: KR3eq042_jc_009-d11.d10d3
+    span:
+    - body
+    - 14887
+    - 14953
+  label: 怔忡脈法
+  type: section
+  level: 3
+- ref:
+    seq: 9
+    marker_id: KR3eq042_jc_009-d11.d10d4
+    span:
+    - body
+    - 14953
+    - 15003
+  label: 治怔忡驚悸大法
+  type: section
+  level: 3
+- ref:
+    seq: 9
+    marker_id: KR3eq042_jc_009-d11.d10d5
+    span:
+    - body
+    - 15003
+    - 15225
+  label: 丹溪治怔忡驚悸活套
+  type: section
+  level: 3
+- ref:
+    seq: 9
+    marker_id: KR3eq042_jc_009-d11.d10d6
+    span:
+    - body
+    - 15225
+    - 15820
+  label: 治怔忡方
+  type: section
+  level: 3
+- ref:
+    seq: 9
+    marker_id: KR3eq042_jc_009-d11.d10d7
+    span:
+    - body
+    - 15820
+    - 15853
+  label: 附方
+  type: section
+  level: 3
+- ref:
+    seq: 9
+    marker_id: KR3eq042_jc_009-d11d11
+    span:
+    - body
+    - 15853
+    - 16128
+  label: 健忘門
+  type: section
+  level: 2
+- ref:
+    seq: 9
+    marker_id: KR3eq042_jc_009-d11.d11d2
+    span:
+    - body
+    - 15856
+    - 15923
+  label: 論
+  type: section
+  level: 3
+- ref:
+    seq: 9
+    marker_id: KR3eq042_jc_009-d11.d11d3
+    span:
+    - body
+    - 15923
+    - 15927
+  label: 健忘脈法
+  type: section
+  level: 3
+- ref:
+    seq: 9
+    marker_id: KR3eq042_jc_009-d11.d11d4
+    span:
+    - body
+    - 15927
+    - 15932
+  label: 治健忘大法
+  type: section
+  level: 3
+- ref:
+    seq: 9
+    marker_id: KR3eq042_jc_009-d11.d11d5
+    span:
+    - body
+    - 15932
+    - 15944
+  label: 丹溪治健忘活套
+  type: section
+  level: 3
+- ref:
+    seq: 9
+    marker_id: KR3eq042_jc_009-d11.d11d6
+    span:
+    - body
+    - 15944
+    - 16099
+  label: 治健忘方
+  type: section
+  level: 3
+- ref:
+    seq: 9
+    marker_id: KR3eq042_jc_009-d11.d11d7
+    span:
+    - body
+    - 16099
+    - 16128
+  label: 附方
+  type: section
+  level: 3
+- ref:
+    seq: 9
+    marker_id: KR3eq042_jc_009-d11d12
+    span:
+    - body
+    - 16128
+    - 16683
+  label: 邪祟門
+  type: section
+  level: 2
+- ref:
+    seq: 9
+    marker_id: KR3eq042_jc_009-d11.d12d2
+    span:
+    - body
+    - 16131
+    - 16271
+  label: 論
+  type: section
+  level: 3
+- ref:
+    seq: 9
+    marker_id: KR3eq042_jc_009-d11.d12d3
+    span:
+    - body
+    - 16271
+    - 16299
+  label: 邪祟脈法
+  type: section
+  level: 3
+- ref:
+    seq: 9
+    marker_id: KR3eq042_jc_009-d11.d12d4
+    span:
+    - body
+    - 16299
+    - 16347
+  label: 治邪祟大法
+  type: section
+  level: 3
+- ref:
+    seq: 9
+    marker_id: KR3eq042_jc_009-d11.d12d5
+    span:
+    - body
+    - 16347
+    - 16439
+  label: 丹溪治邪祟活套
+  type: section
+  level: 3
+- ref:
+    seq: 9
+    marker_id: KR3eq042_jc_009-d11.d12d6
+    span:
+    - body
+    - 16439
+    - 16668
+  label: 治邪祟方
+  type: section
+  level: 3
+- ref:
+    seq: 9
+    marker_id: KR3eq042_jc_009-d11.d12d7
+    span:
+    - body
+    - 16668
+    - 16683
+  label: 附方
+  type: section
+  level: 3
+- ref:
+    seq: 10
+    marker_id: KR3eq042_jc_010-d12.h1s1
+    span:
+    - body
+    - 0
+    - 13462
+  label: 卷之十
+  type: section
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR3eq042_jc_010-d12d2
+    span:
+    - body
+    - 3
+    - 2227
+  label: 黃疸門
+  type: section
+  level: 2
+- ref:
+    seq: 10
+    marker_id: KR3eq042_jc_010-d12.d2d2
+    span:
+    - body
+    - 6
+    - 210
+  label: 論
+  type: section
+  level: 3
+- ref:
+    seq: 10
+    marker_id: KR3eq042_jc_010-d12.d2d3
+    span:
+    - body
+    - 210
+    - 393
+  label: 黃疸脈法
+  type: section
+  level: 3
+- ref:
+    seq: 10
+    marker_id: KR3eq042_jc_010-d12.d2d4
+    span:
+    - body
+    - 393
+    - 595
+  label: 治黃疸大法
+  type: section
+  level: 3
+- ref:
+    seq: 10
+    marker_id: KR3eq042_jc_010-d12.d2d5
+    span:
+    - body
+    - 595
+    - 976
+  label: 丹溪治黃疸活套
+  type: section
+  level: 3
+- ref:
+    seq: 10
+    marker_id: KR3eq042_jc_010-d12.d2d6
+    span:
+    - body
+    - 976
+    - 1923
+  label: 治黃疸方
+  type: section
+  level: 3
+- ref:
+    seq: 10
+    marker_id: KR3eq042_jc_010-d12.d2d7
+    span:
+    - body
+    - 1923
+    - 2227
+  label: 附方
+  type: section
+  level: 3
+- ref:
+    seq: 10
+    marker_id: KR3eq042_jc_010-d12d3
+    span:
+    - body
+    - 2227
+    - 3704
+  label: 霍亂門
+  type: section
+  level: 2
+- ref:
+    seq: 10
+    marker_id: KR3eq042_jc_010-d12.d3d2
+    span:
+    - body
+    - 2230
+    - 2567
+  label: 論
+  type: section
+  level: 3
+- ref:
+    seq: 10
+    marker_id: KR3eq042_jc_010-d12.d3d3
+    span:
+    - body
+    - 2567
+    - 2627
+  label: 霍亂脈法
+  type: section
+  level: 3
+- ref:
+    seq: 10
+    marker_id: KR3eq042_jc_010-d12.d3d4
+    span:
+    - body
+    - 2627
+    - 2734
+  label: 治霍亂大法
+  type: section
+  level: 3
+- ref:
+    seq: 10
+    marker_id: KR3eq042_jc_010-d12.d3d5
+    span:
+    - body
+    - 2734
+    - 3140
+  label: 丹溪治霍亂活套
+  type: section
+  level: 3
+- ref:
+    seq: 10
+    marker_id: KR3eq042_jc_010-d12.d3d6
+    span:
+    - body
+    - 3140
+    - 3640
+  label: 治霍亂方
+  type: section
+  level: 3
+- ref:
+    seq: 10
+    marker_id: KR3eq042_jc_010-d12.d3d7
+    span:
+    - body
+    - 3640
+    - 3704
+  label: 附方
+  type: section
+  level: 3
+- ref:
+    seq: 10
+    marker_id: KR3eq042_jc_010-d12d4
+    span:
+    - body
+    - 3704
+    - 5096
+  label: 厥門
+  type: section
+  level: 2
+- ref:
+    seq: 10
+    marker_id: KR3eq042_jc_010-d12.d4d2
+    span:
+    - body
+    - 3706
+    - 3905
+  label: 論
+  type: section
+  level: 3
+- ref:
+    seq: 10
+    marker_id: KR3eq042_jc_010-d12.d4d3
+    span:
+    - body
+    - 3905
+    - 3975
+  label: 厥症脈法
+  type: section
+  level: 3
+- ref:
+    seq: 10
+    marker_id: KR3eq042_jc_010-d12.d4d4
+    span:
+    - body
+    - 3975
+    - 4432
+  label: 治厥症大法
+  type: section
+  level: 3
+- ref:
+    seq: 10
+    marker_id: KR3eq042_jc_010-d12.d4d5
+    span:
+    - body
+    - 4432
+    - 4718
+  label: 丹溪治厥活套
+  type: section
+  level: 3
+- ref:
+    seq: 10
+    marker_id: KR3eq042_jc_010-d12.d4d6
+    span:
+    - body
+    - 4718
+    - 5004
+  label: 治厥方
+  type: section
+  level: 3
+- ref:
+    seq: 10
+    marker_id: KR3eq042_jc_010-d12.d4d7
+    span:
+    - body
+    - 5004
+    - 5096
+  label: 附方
+  type: section
+  level: 3
+- ref:
+    seq: 10
+    marker_id: KR3eq042_jc_010-d12d5
+    span:
+    - body
+    - 5096
+    - 6594
+  label: 痹門
+  type: section
+  level: 2
+- ref:
+    seq: 10
+    marker_id: KR3eq042_jc_010-d12.d5d2
+    span:
+    - body
+    - 5098
+    - 5404
+  label: 論
+  type: section
+  level: 3
+- ref:
+    seq: 10
+    marker_id: KR3eq042_jc_010-d12.d5d3
+    span:
+    - body
+    - 5404
+    - 5463
+  label: 痹脈法
+  type: section
+  level: 3
+- ref:
+    seq: 10
+    marker_id: KR3eq042_jc_010-d12.d5d4
+    span:
+    - body
+    - 5463
+    - 5621
+  label: 治痹大法
+  type: section
+  level: 3
+- ref:
+    seq: 10
+    marker_id: KR3eq042_jc_010-d12.d5d5
+    span:
+    - body
+    - 5621
+    - 5774
+  label: 丹溪治痹活套
+  type: section
+  level: 3
+- ref:
+    seq: 10
+    marker_id: KR3eq042_jc_010-d12.d5d6
+    span:
+    - body
+    - 5774
+    - 6558
+  label: 治痹方
+  type: section
+  level: 3
+- ref:
+    seq: 10
+    marker_id: KR3eq042_jc_010-d12.d5d7
+    span:
+    - body
+    - 6558
+    - 6594
+  label: 附方
+  type: section
+  level: 3
+- ref:
+    seq: 10
+    marker_id: KR3eq042_jc_010-d12d6
+    span:
+    - body
+    - 6594
+    - 7486
+  label: 吞酸門
+  type: section
+  level: 2
+- ref:
+    seq: 10
+    marker_id: KR3eq042_jc_010-d12.d6d2
+    span:
+    - body
+    - 6597
+    - 6811
+  label: 論
+  type: section
+  level: 3
+- ref:
+    seq: 10
+    marker_id: KR3eq042_jc_010-d12.d6d3
+    span:
+    - body
+    - 6811
+    - 6841
+  label: 吞酸脈法
+  type: section
+  level: 3
+- ref:
+    seq: 10
+    marker_id: KR3eq042_jc_010-d12.d6d4
+    span:
+    - body
+    - 6841
+    - 6992
+  label: 治吐酸大法
+  type: section
+  level: 3
+- ref:
+    seq: 10
+    marker_id: KR3eq042_jc_010-d12.d6d5
+    span:
+    - body
+    - 6992
+    - 7061
+  label: 丹溪治吐酸活套
+  type: section
+  level: 3
+- ref:
+    seq: 10
+    marker_id: KR3eq042_jc_010-d12.d6d6
+    span:
+    - body
+    - 7061
+    - 7474
+  label: 治吐酸方
+  type: section
+  level: 3
+- ref:
+    seq: 10
+    marker_id: KR3eq042_jc_010-d12.d6d7
+    span:
+    - body
+    - 7474
+    - 7486
+  label: 附方
+  type: section
+  level: 3
+- ref:
+    seq: 10
+    marker_id: KR3eq042_jc_010-d12d7
+    span:
+    - body
+    - 7486
+    - 9169
+  label: 咳逆門
+  type: section
+  level: 2
+- ref:
+    seq: 10
+    marker_id: KR3eq042_jc_010-d12.d7d2
+    span:
+    - body
+    - 7489
+    - 7888
+  label: 論
+  type: section
+  level: 3
+- ref:
+    seq: 10
+    marker_id: KR3eq042_jc_010-d12.d7d3
+    span:
+    - body
+    - 7888
+    - 7930
+  label: 咳逆脈法
+  type: section
+  level: 3
+- ref:
+    seq: 10
+    marker_id: KR3eq042_jc_010-d12.d7d4
+    span:
+    - body
+    - 7930
+    - 8348
+  label: 治咳逆大法
+  type: section
+  level: 3
+- ref:
+    seq: 10
+    marker_id: KR3eq042_jc_010-d12.d7d5
+    span:
+    - body
+    - 8348
+    - 8559
+  label: 丹溪治咳逆活套
+  type: section
+  level: 3
+- ref:
+    seq: 10
+    marker_id: KR3eq042_jc_010-d12.d7d6
+    span:
+    - body
+    - 8559
+    - 9097
+  label: 治咳逆方
+  type: section
+  level: 3
+- ref:
+    seq: 10
+    marker_id: KR3eq042_jc_010-d12.d7d7
+    span:
+    - body
+    - 9097
+    - 9169
+  label: 附方
+  type: section
+  level: 3
+- ref:
+    seq: 10
+    marker_id: KR3eq042_jc_010-d12d8
+    span:
+    - body
+    - 9169
+    - 11064
+  label: 痛風門
+  type: section
+  level: 2
+- ref:
+    seq: 10
+    marker_id: KR3eq042_jc_010-d12.d8d2
+    span:
+    - body
+    - 9172
+    - 9441
+  label: 論
+  type: section
+  level: 3
+- ref:
+    seq: 10
+    marker_id: KR3eq042_jc_010-d12.d8d3
+    span:
+    - body
+    - 9441
+    - 9481
+  label: 痛風脈法
+  type: section
+  level: 3
+- ref:
+    seq: 10
+    marker_id: KR3eq042_jc_010-d12.d8d4
+    span:
+    - body
+    - 9481
+    - 9684
+  label: 治痛風大法
+  type: section
+  level: 3
+- ref:
+    seq: 10
+    marker_id: KR3eq042_jc_010-d12.d8d5
+    span:
+    - body
+    - 9684
+    - 10220
+  label: 丹溪治痛風活套
+  type: section
+  level: 3
+- ref:
+    seq: 10
+    marker_id: KR3eq042_jc_010-d12.d8d6
+    span:
+    - body
+    - 10220
+    - 11026
+  label: 治痛風方
+  type: section
+  level: 3
+- ref:
+    seq: 10
+    marker_id: KR3eq042_jc_010-d12.d8d7
+    span:
+    - body
+    - 11026
+    - 11064
+  label: 附方
+  type: section
+  level: 3
+- ref:
+    seq: 10
+    marker_id: KR3eq042_jc_010-d12d9
+    span:
+    - body
+    - 11064
+    - 12241
+  label: 傷損門
+  type: section
+  level: 2
+- ref:
+    seq: 10
+    marker_id: KR3eq042_jc_010-d12.d9d2
+    span:
+    - body
+    - 11067
+    - 11233
+  label: 論
+  type: section
+  level: 3
+- ref:
+    seq: 10
+    marker_id: KR3eq042_jc_010-d12.d9d3
+    span:
+    - body
+    - 11233
+    - 11310
+  label: 傷損脈法
+  type: section
+  level: 3
+- ref:
+    seq: 10
+    marker_id: KR3eq042_jc_010-d12.d9d4
+    span:
+    - body
+    - 11310
+    - 11454
+  label: 治傷損大法
+  type: section
+  level: 3
+- ref:
+    seq: 10
+    marker_id: KR3eq042_jc_010-d12.d9d5
+    span:
+    - body
+    - 11454
+    - 11677
+  label: 丹溪治傷損活套
+  type: section
+  level: 3
+- ref:
+    seq: 10
+    marker_id: KR3eq042_jc_010-d12.d9d6
+    span:
+    - body
+    - 11677
+    - 12214
+  label: 治傷損方
+  type: section
+  level: 3
+- ref:
+    seq: 10
+    marker_id: KR3eq042_jc_010-d12.d9d7
+    span:
+    - body
+    - 12214
+    - 12241
+  label: 附方
+  type: section
+  level: 3
+- ref:
+    seq: 10
+    marker_id: KR3eq042_jc_010-d12d10
+    span:
+    - body
+    - 12241
+    - 13462
+  label: 破傷風門
+  type: section
+  level: 2
+- ref:
+    seq: 10
+    marker_id: KR3eq042_jc_010-d12.d10d2
+    span:
+    - body
+    - 12245
+    - 12616
+  label: 論
+  type: section
+  level: 3
+- ref:
+    seq: 10
+    marker_id: KR3eq042_jc_010-d12.d10d3
+    span:
+    - body
+    - 12616
+    - 12646
+  label: 破傷風脈法
+  type: section
+  level: 3
+- ref:
+    seq: 10
+    marker_id: KR3eq042_jc_010-d12.d10d4
+    span:
+    - body
+    - 12646
+    - 12812
+  label: 治破傷風大法
+  type: section
+  level: 3
+- ref:
+    seq: 10
+    marker_id: KR3eq042_jc_010-d12.d10d5
+    span:
+    - body
+    - 12812
+    - 12899
+  label: 丹溪治破傷活套
+  type: section
+  level: 3
+- ref:
+    seq: 10
+    marker_id: KR3eq042_jc_010-d12.d10d6
+    span:
+    - body
+    - 12899
+    - 13444
+  label: 治破傷風方
+  type: section
+  level: 3
+- ref:
+    seq: 10
+    marker_id: KR3eq042_jc_010-d12.d10d7
+    span:
+    - body
+    - 13444
+    - 13462
+  label: 附方
+  type: section
+  level: 3
+- ref:
+    seq: 11
+    marker_id: KR3eq042_jc_011-d13.h1s1
+    span:
+    - body
+    - 0
+    - 12994
+  label: 卷之十一
+  type: section
+  level: 1
+- ref:
+    seq: 11
+    marker_id: KR3eq042_jc_011-d13d2
+    span:
+    - body
+    - 4
+    - 7690
+  label: 癰疽瘡瘍門
+  type: section
+  level: 2
+- ref:
+    seq: 11
+    marker_id: KR3eq042_jc_011-d13.d2d2
+    span:
+    - body
+    - 9
+    - 440
+  label: 論
+  type: section
+  level: 3
+- ref:
+    seq: 11
+    marker_id: KR3eq042_jc_011-d13.d2d3
+    span:
+    - body
+    - 440
+    - 591
+  label: 癰瘍脈法
+  type: section
+  level: 3
+- ref:
+    seq: 11
+    marker_id: KR3eq042_jc_011-d13.d2d4
+    span:
+    - body
+    - 591
+    - 4381
+  label: 治癰疽大法
+  type: section
+  level: 3
+- ref:
+    seq: 11
+    marker_id: KR3eq042_jc_011-d13.d2d5
+    span:
+    - body
+    - 4381
+    - 5904
+  label: 丹溪治癰疽諸毒活套
+  type: section
+  level: 3
+- ref:
+    seq: 11
+    marker_id: KR3eq042_jc_011-d13.d2d6
+    span:
+    - body
+    - 5904
+    - 7299
+  label: 治癰疽諸毒藥方
+  type: section
+  level: 3
+- ref:
+    seq: 11
+    marker_id: KR3eq042_jc_011-d13.d2d7
+    span:
+    - body
+    - 7299
+    - 7690
+  label: 附方
+  type: section
+  level: 3
+- ref:
+    seq: 11
+    marker_id: KR3eq042_jc_011-d13d3
+    span:
+    - body
+    - 7690
+    - 9278
+  label: 斑疹門
+  type: section
+  level: 2
+- ref:
+    seq: 11
+    marker_id: KR3eq042_jc_011-d13.d3d2
+    span:
+    - body
+    - 7693
+    - 8026
+  label: 論
+  type: section
+  level: 3
+- ref:
+    seq: 11
+    marker_id: KR3eq042_jc_011-d13.d3d3
+    span:
+    - body
+    - 8026
+    - 8081
+  label: 斑疹脈法
+  type: section
+  level: 3
+- ref:
+    seq: 11
+    marker_id: KR3eq042_jc_011-d13.d3d4
+    span:
+    - body
+    - 8081
+    - 8218
+  label: 治斑疹大法
+  type: section
+  level: 3
+- ref:
+    seq: 11
+    marker_id: KR3eq042_jc_011-d13.d3d5
+    span:
+    - body
+    - 8218
+    - 8494
+  label: 丹溪治斑疹活套
+  type: section
+  level: 3
+- ref:
+    seq: 11
+    marker_id: KR3eq042_jc_011-d13.d3d6
+    span:
+    - body
+    - 8494
+    - 9229
+  label: 治斑疹方
+  type: section
+  level: 3
+- ref:
+    seq: 11
+    marker_id: KR3eq042_jc_011-d13.d3d7
+    span:
+    - body
+    - 9229
+    - 9278
+  label: 附方
+  type: section
+  level: 3
+- ref:
+    seq: 11
+    marker_id: KR3eq042_jc_011-d13d4
+    span:
+    - body
+    - 9278
+    - 10673
+  label: 痔門
+  type: section
+  level: 2
+- ref:
+    seq: 11
+    marker_id: KR3eq042_jc_011-d13.d4d2
+    span:
+    - body
+    - 9280
+    - 9478
+  label: 論
+  type: section
+  level: 3
+- ref:
+    seq: 11
+    marker_id: KR3eq042_jc_011-d13.d4d3
+    span:
+    - body
+    - 9478
+    - 9493
+  label: 痔脈法
+  type: section
+  level: 3
+- ref:
+    seq: 11
+    marker_id: KR3eq042_jc_011-d13.d4d4
+    span:
+    - body
+    - 9493
+    - 9610
+  label: 治痔大法
+  type: section
+  level: 3
+- ref:
+    seq: 11
+    marker_id: KR3eq042_jc_011-d13.d4d5
+    span:
+    - body
+    - 9610
+    - 9940
+  label: 丹溪治痔活套
+  type: section
+  level: 3
+- ref:
+    seq: 11
+    marker_id: KR3eq042_jc_011-d13.d4d6
+    span:
+    - body
+    - 9940
+    - 10658
+  label: 治痔方
+  type: section
+  level: 3
+- ref:
+    seq: 11
+    marker_id: KR3eq042_jc_011-d13.d4d7
+    span:
+    - body
+    - 10658
+    - 10673
+  label: 附方
+  type: section
+  level: 3
+- ref:
+    seq: 11
+    marker_id: KR3eq042_jc_011-d13d5
+    span:
+    - body
+    - 10673
+    - 11918
+  label: 癘風門
+  type: section
+  level: 2
+- ref:
+    seq: 11
+    marker_id: KR3eq042_jc_011-d13.d5d2
+    span:
+    - body
+    - 10676
+    - 11187
+  label: 論
+  type: section
+  level: 3
+- ref:
+    seq: 11
+    marker_id: KR3eq042_jc_011-d13.d5d3
+    span:
+    - body
+    - 11187
+    - 11215
+  label: 癘風脈法
+  type: section
+  level: 3
+- ref:
+    seq: 11
+    marker_id: KR3eq042_jc_011-d13.d5d4
+    span:
+    - body
+    - 11215
+    - 11591
+  label: 治癘風大法
+  type: section
+  level: 3
+- ref:
+    seq: 11
+    marker_id: KR3eq042_jc_011-d13.d5d5
+    span:
+    - body
+    - 11591
+    - 11837
+  label: 治癘風方
+  type: section
+  level: 3
+- ref:
+    seq: 11
+    marker_id: KR3eq042_jc_011-d13.d5d6
+    span:
+    - body
+    - 11837
+    - 11918
+  label: 附方
+  type: section
+  level: 3
+- ref:
+    seq: 11
+    marker_id: KR3eq042_jc_011-d13d6
+    span:
+    - body
+    - 11918
+    - 12994
+  label: 喉痹門
+  type: section
+  level: 2
+- ref:
+    seq: 11
+    marker_id: KR3eq042_jc_011-d13.d6d2
+    span:
+    - body
+    - 11921
+    - 12224
+  label: 論
+  type: section
+  level: 3
+- ref:
+    seq: 11
+    marker_id: KR3eq042_jc_011-d13.d6d3
+    span:
+    - body
+    - 12224
+    - 12245
+  label: 喉痹脈法
+  type: section
+  level: 3
+- ref:
+    seq: 11
+    marker_id: KR3eq042_jc_011-d13.d6d4
+    span:
+    - body
+    - 12245
+    - 12376
+  label: 治喉痹大法
+  type: section
+  level: 3
+- ref:
+    seq: 11
+    marker_id: KR3eq042_jc_011-d13.d6d5
+    span:
+    - body
+    - 12376
+    - 12519
+  label: 丹溪治喉痹活套
+  type: section
+  level: 3
+- ref:
+    seq: 11
+    marker_id: KR3eq042_jc_011-d13.d6d6
+    span:
+    - body
+    - 12519
+    - 12977
+  label: 治喉痹方
+  type: section
+  level: 3
+- ref:
+    seq: 11
+    marker_id: KR3eq042_jc_011-d13.d6d7
+    span:
+    - body
+    - 12977
+    - 12994
+  label: 附方
+  type: section
+  level: 3
+- ref:
+    seq: 12
+    marker_id: KR3eq042_jc_012-d14.h1s1
+    span:
+    - body
+    - 0
+    - 10804
+  label: 卷之十二
+  type: section
+  level: 1
+- ref:
+    seq: 12
+    marker_id: KR3eq042_jc_012-d14d2
+    span:
+    - body
+    - 4
+    - 3193
+  label: 月經門
+  type: section
+  level: 2
+- ref:
+    seq: 12
+    marker_id: KR3eq042_jc_012-d14.d2d2
+    span:
+    - body
+    - 7
+    - 406
+  label: 論
+  type: section
+  level: 3
+- ref:
+    seq: 12
+    marker_id: KR3eq042_jc_012-d14.d2d3
+    span:
+    - body
+    - 406
+    - 698
+  label: 月經脈法
+  type: section
+  level: 3
+- ref:
+    seq: 12
+    marker_id: KR3eq042_jc_012-d14.d2d4
+    span:
+    - body
+    - 698
+    - 1237
+  label: 治月經大法
+  type: section
+  level: 3
+- ref:
+    seq: 12
+    marker_id: KR3eq042_jc_012-d14.d2d5
+    span:
+    - body
+    - 1237
+    - 1678
+  label: 丹溪治月經活套
+  type: section
+  level: 3
+- ref:
+    seq: 12
+    marker_id: KR3eq042_jc_012-d14.d2d6
+    span:
+    - body
+    - 1678
+    - 3160
+  label: 治月經方
+  type: section
+  level: 3
+- ref:
+    seq: 12
+    marker_id: KR3eq042_jc_012-d14.d2d7
+    span:
+    - body
+    - 3160
+    - 3193
+  label: 附方
+  type: section
+  level: 3
+- ref:
+    seq: 12
+    marker_id: KR3eq042_jc_012-d14d3
+    span:
+    - body
+    - 3193
+    - 4401
+  label: 帶下門
+  type: section
+  level: 2
+- ref:
+    seq: 12
+    marker_id: KR3eq042_jc_012-d14.d3d2
+    span:
+    - body
+    - 3196
+    - 3295
+  label: 論
+  type: section
+  level: 3
+- ref:
+    seq: 12
+    marker_id: KR3eq042_jc_012-d14.d3d3
+    span:
+    - body
+    - 3295
+    - 3325
+  label: 帶下脈法
+  type: section
+  level: 3
+- ref:
+    seq: 12
+    marker_id: KR3eq042_jc_012-d14.d3d4
+    span:
+    - body
+    - 3325
+    - 3421
+  label: 治帶下大法
+  type: section
+  level: 3
+- ref:
+    seq: 12
+    marker_id: KR3eq042_jc_012-d14.d3d5
+    span:
+    - body
+    - 3421
+    - 3695
+  label: 丹溪治帶下活套
+  type: section
+  level: 3
+- ref:
+    seq: 12
+    marker_id: KR3eq042_jc_012-d14.d3d6
+    span:
+    - body
+    - 3695
+    - 4243
+  label: 治帶下方
+  type: section
+  level: 3
+- ref:
+    seq: 12
+    marker_id: KR3eq042_jc_012-d14.d3d7
+    span:
+    - body
+    - 4243
+    - 4401
+  label: 附方
+  type: section
+  level: 3
+- ref:
+    seq: 12
+    marker_id: KR3eq042_jc_012-d14d4
+    span:
+    - body
+    - 4401
+    - 8341
+  label: 胎孕門
+  type: section
+  level: 2
+- ref:
+    seq: 12
+    marker_id: KR3eq042_jc_012-d14.d4d2
+    span:
+    - body
+    - 4404
+    - 4830
+  label: 論
+  type: section
+  level: 3
+- ref:
+    seq: 12
+    marker_id: KR3eq042_jc_012-d14.d4d3
+    span:
+    - body
+    - 4830
+    - 4986
+  label: 胎孕脈法
+  type: section
+  level: 3
+- ref:
+    seq: 12
+    marker_id: KR3eq042_jc_012-d14.d4d4
+    span:
+    - body
+    - 4986
+    - 5256
+  label: 治產前大法
+  type: section
+  level: 3
+- ref:
+    seq: 12
+    marker_id: KR3eq042_jc_012-d14.d4d5
+    span:
+    - body
+    - 5256
+    - 5739
+  label: 丹溪治產前活套
+  type: section
+  level: 3
+- ref:
+    seq: 12
+    marker_id: KR3eq042_jc_012-d14.d4d6
+    span:
+    - body
+    - 5739
+    - 8204
+  label: 治胎前藥方
+  type: section
+  level: 3
+- ref:
+    seq: 12
+    marker_id: KR3eq042_jc_012-d14.d4d7
+    span:
+    - body
+    - 8204
+    - 8341
+  label: 附方
+  type: section
+  level: 3
+- ref:
+    seq: 12
+    marker_id: KR3eq042_jc_012-d14d5
+    span:
+    - body
+    - 8341
+    - 10804
+  label: 產後門
+  type: section
+  level: 2
+- ref:
+    seq: 12
+    marker_id: KR3eq042_jc_012-d14.d5d2
+    span:
+    - body
+    - 8344
+    - 8618
+  label: 論
+  type: section
+  level: 3
+- ref:
+    seq: 12
+    marker_id: KR3eq042_jc_012-d14.d5d3
+    span:
+    - body
+    - 8618
+    - 8637
+  label: 脈法
+  type: section
+  level: 3
+- ref:
+    seq: 12
+    marker_id: KR3eq042_jc_012-d14.d5d4
+    span:
+    - body
+    - 8637
+    - 9001
+  label: 治產後大法
+  type: section
+  level: 3
+- ref:
+    seq: 12
+    marker_id: KR3eq042_jc_012-d14.d5d5
+    span:
+    - body
+    - 9001
+    - 9487
+  label: 丹溪治產後活套
+  type: section
+  level: 3
+- ref:
+    seq: 12
+    marker_id: KR3eq042_jc_012-d14.d5d6
+    span:
+    - body
+    - 9487
+    - 10741
+  label: 治產後方
+  type: section
+  level: 3
+- ref:
+    seq: 12
+    marker_id: KR3eq042_jc_012-d14.d5d7
+    span:
+    - body
+    - 10741
+    - 10804
+  label: 附方
+  type: section
+  level: 3
+- ref:
+    seq: 13
+    marker_id: KR3eq042_jc_013-d15.h1s1
+    span:
+    - body
+    - 0
+    - 11976
+  label: 卷之十三
+  type: section
+  level: 1
+- ref:
+    seq: 13
+    marker_id: KR3eq042_jc_013-d15d2
+    span:
+    - body
+    - 4
+    - 2871
+  label: 小兒門
+  type: section
+  level: 2
+- ref:
+    seq: 13
+    marker_id: KR3eq042_jc_013-d15.d2d2
+    span:
+    - body
+    - 7
+    - 318
+  label: 論
+  type: section
+  level: 3
+- ref:
+    seq: 13
+    marker_id: KR3eq042_jc_013-d15.d2d3
+    span:
+    - body
+    - 318
+    - 538
+  label: 小兒脈法
+  type: section
+  level: 3
+- ref:
+    seq: 13
+    marker_id: KR3eq042_jc_013-d15.d2d4
+    span:
+    - body
+    - 538
+    - 2292
+  label: 論小兒大法
+  type: section
+  level: 3
+- ref:
+    seq: 13
+    marker_id: KR3eq042_jc_013-d15.d2d5
+    span:
+    - body
+    - 2292
+    - 2439
+  label: 丹溪治小兒活套
+  type: section
+  level: 3
+- ref:
+    seq: 13
+    marker_id: KR3eq042_jc_013-d15.d2d6
+    span:
+    - body
+    - 2439
+    - 2658
+  label: 治小兒方
+  type: section
+  level: 3
+- ref:
+    seq: 13
+    marker_id: KR3eq042_jc_013-d15.d2d7
+    span:
+    - body
+    - 2658
+    - 2871
+  label: 附方
+  type: section
+  level: 3
+- ref:
+    seq: 13
+    marker_id: KR3eq042_jc_013-d15d3
+    span:
+    - body
+    - 2871
+    - 4997
+  label: 急慢驚風門
+  type: section
+  level: 2
+- ref:
+    seq: 13
+    marker_id: KR3eq042_jc_013-d15.d3d2
+    span:
+    - body
+    - 2876
+    - 3181
+  label: 論
+  type: section
+  level: 3
+- ref:
+    seq: 13
+    marker_id: KR3eq042_jc_013-d15.d3d3
+    span:
+    - body
+    - 3181
+    - 3186
+  label: 脈法
+  type: section
+  level: 3
+- ref:
+    seq: 13
+    marker_id: KR3eq042_jc_013-d15.d3d4
+    span:
+    - body
+    - 3186
+    - 3256
+  label: 治驚大法
+  type: section
+  level: 3
+- ref:
+    seq: 13
+    marker_id: KR3eq042_jc_013-d15.d3d5
+    span:
+    - body
+    - 3256
+    - 3445
+  label: 丹溪治急驚風活套
+  type: section
+  level: 3
+- ref:
+    seq: 13
+    marker_id: KR3eq042_jc_013-d15.d3d6
+    span:
+    - body
+    - 3445
+    - 3792
+  label: 附搐
+  type: section
+  level: 3
+- ref:
+    seq: 13
+    marker_id: KR3eq042_jc_013-d15.d3d7
+    span:
+    - body
+    - 3792
+    - 4852
+  label: 治急慢驚風方
+  type: section
+  level: 3
+- ref:
+    seq: 13
+    marker_id: KR3eq042_jc_013-d15.d3d8
+    span:
+    - body
+    - 4852
+    - 4997
+  label: 附方
+  type: section
+  level: 3
+- ref:
+    seq: 13
+    marker_id: KR3eq042_jc_013-d15d4
+    span:
+    - body
+    - 4997
+    - 6210
+  label: 疳症門
+  type: section
+  level: 2
+- ref:
+    seq: 13
+    marker_id: KR3eq042_jc_013-d15.d4d2
+    span:
+    - body
+    - 5000
+    - 5180
+  label: 論
+  type: section
+  level: 3
+- ref:
+    seq: 13
+    marker_id: KR3eq042_jc_013-d15.d4d3
+    span:
+    - body
+    - 5180
+    - 5185
+  label: 脈法
+  type: section
+  level: 3
+- ref:
+    seq: 13
+    marker_id: KR3eq042_jc_013-d15.d4d4
+    span:
+    - body
+    - 5185
+    - 5512
+  label: 治疳症大法
+  type: section
+  level: 3
+- ref:
+    seq: 13
+    marker_id: KR3eq042_jc_013-d15.d4d5
+    span:
+    - body
+    - 5512
+    - 5606
+  label: 丹溪治疳活套
+  type: section
+  level: 3
+- ref:
+    seq: 13
+    marker_id: KR3eq042_jc_013-d15.d4d6
+    span:
+    - body
+    - 5606
+    - 6084
+  label: 治疳症方
+  type: section
+  level: 3
+- ref:
+    seq: 13
+    marker_id: KR3eq042_jc_013-d15.d4d7
+    span:
+    - body
+    - 6084
+    - 6210
+  label: 附方
+  type: section
+  level: 3
+- ref:
+    seq: 13
+    marker_id: KR3eq042_jc_013-d15d5
+    span:
+    - body
+    - 6210
+    - 7531
+  label: 吐瀉門
+  type: section
+  level: 2
+- ref:
+    seq: 13
+    marker_id: KR3eq042_jc_013-d15.d5d2
+    span:
+    - body
+    - 6213
+    - 6312
+  label: 論
+  type: section
+  level: 3
+- ref:
+    seq: 13
+    marker_id: KR3eq042_jc_013-d15.d5d3
+    span:
+    - body
+    - 6312
+    - 6317
+  label: 脈法
+  type: section
+  level: 3
+- ref:
+    seq: 13
+    marker_id: KR3eq042_jc_013-d15.d5d4
+    span:
+    - body
+    - 6317
+    - 6707
+  label: 治小兒吐瀉大法
+  type: section
+  level: 3
+- ref:
+    seq: 13
+    marker_id: KR3eq042_jc_013-d15.d5d5
+    span:
+    - body
+    - 6707
+    - 6948
+  label: 丹溪治吐瀉活套
+  type: section
+  level: 3
+- ref:
+    seq: 13
+    marker_id: KR3eq042_jc_013-d15.d5d6
+    span:
+    - body
+    - 6948
+    - 7098
+  label: 治吐瀉方
+  type: section
+  level: 3
+- ref:
+    seq: 13
+    marker_id: KR3eq042_jc_013-d15.d5d7
+    span:
+    - body
+    - 7098
+    - 7448
+  label: 小兒拾遺
+  type: section
+  level: 3
+- ref:
+    seq: 13
+    marker_id: KR3eq042_jc_013-d15.d5d8
+    span:
+    - body
+    - 7448
+    - 7531
+  label: 附方
+  type: section
+  level: 3
+- ref:
+    seq: 13
+    marker_id: KR3eq042_jc_013-d15d6
+    span:
+    - body
+    - 7531
+    - 11976
+  label: 痘疹門
+  type: section
+  level: 2
+- ref:
+    seq: 13
+    marker_id: KR3eq042_jc_013-d15.d6d2
+    span:
+    - body
+    - 7534
+    - 7867
+  label: 論
+  type: section
+  level: 3
+- ref:
+    seq: 13
+    marker_id: KR3eq042_jc_013-d15.d6d3
+    span:
+    - body
+    - 7867
+    - 7872
+  label: 脈法
+  type: section
+  level: 3
+- ref:
+    seq: 13
+    marker_id: KR3eq042_jc_013-d15.d6d4
+    span:
+    - body
+    - 7872
+    - 8163
+  label: 治痘疹大法
+  type: section
+  level: 3
+- ref:
+    seq: 13
+    marker_id: KR3eq042_jc_013-d15.d6d5
+    span:
+    - body
+    - 8163
+    - 9805
+  label: 丹溪治痘疹活套
+  type: section
+  level: 3
+- ref:
+    seq: 13
+    marker_id: KR3eq042_jc_013-d15.d6d6
+    span:
+    - body
+    - 9805
+    - 11627
+  label: 治痘疹方
+  type: section
+  level: 3
+- ref:
+    seq: 13
+    marker_id: KR3eq042_jc_013-d15.d6d7
+    span:
+    - body
+    - 11627
+    - 11976
+  label: 附方
+  type: section
+  level: 3
+hash: sha256:c19c0e0e8b70bfe980bcff8710b3af48d1c5e2024e2efdd5d8f537b911ccaa49
