@@ -47,6 +47,7 @@ markers:
   - {type: punctuation, offset: 59, content: 、, id: KR3eq042_jc_000-bkkpn29}
   - {type: 'tls:seg', offset: 59, content: '', id: KR3eq042_jc_000-d2.p2s14}
   - {type: punctuation, offset: 59, content: 《, id: KR3eq042_jc_000-bkkpn30}
+  - {type: substitution, offset: 62, original: 錄, replacement: 録, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-20840}}
   - {type: punctuation, offset: 63, content: 》, id: KR3eq042_jc_000-bkkpn31}
   - {type: punctuation, offset: 65, content: ，, id: KR3eq042_jc_000-bkkpn32}
   - {type: 'tls:seg', offset: 65, content: '', id: KR3eq042_jc_000-d2.p2s15}
@@ -128,13 +129,16 @@ markers:
   - {type: 'tls:seg', offset: 288, content: '', id: KR3eq042_jc_000-d2.p2s51}
   - {type: punctuation, offset: 295, content: ，, id: KR3eq042_jc_000-bkkpn73}
   - {type: 'tls:seg', offset: 295, content: '', id: KR3eq042_jc_000-d2.p2s52}
+  - {type: substitution, offset: 297, original: 羨, replacement: 羡, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-20809}}
+  - {type: substitution, offset: 302, original: 產, replacement: 産, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-20835}}
   - {type: punctuation, offset: 306, content: ，, id: KR3eq042_jc_000-bkkpn74}
   - {type: 'tls:seg', offset: 306, content: '', id: KR3eq042_jc_000-d2.p2s53}
   - {type: punctuation, offset: 315, content: 。, id: KR3eq042_jc_000-bkkpn75}
   - {type: xml-element, offset: 315, content: '', id: KR3eq042_jc_000-d2p2_end, name: p, role: close, attrs: {'xml:id': KR3eq042_jc_000-d2p2}}
   - {type: xml-element, offset: 315, content: '', id: KR3eq042_jc_000-d2p4, name: p, role: open, attrs: {'xml:id': KR3eq042_jc_000-d2p4}}
   - {type: 'tls:seg', offset: 315, content: '', id: KR3eq042_jc_000-d2.p4s1}
+  - {type: substitution, offset: 317, original: 樸, replacement: 朴, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-20163}}
   - {type: xml-element, offset: 325, content: '', id: KR3eq042_jc_000-d2p4_end, name: p, role: close, attrs: {'xml:id': KR3eq042_jc_000-d2p4}}
   body: []
   back: []
-hash: sha256:a74cb984bc5d5ec662d0e54f1f74b446d19bfcb8326f628541b668587495c5af
+hash: sha256:9b93b4b6db194d9de6d0e188de2bf3a5b595bfb06b4e714d6668a6a7c1426b53
